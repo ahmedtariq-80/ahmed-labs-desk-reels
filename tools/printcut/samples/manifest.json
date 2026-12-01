@@ -1,0 +1,52 @@
+[
+  {
+    "name": "calculator_and_pen",
+    "file": "calculator_and_pen_cut.png",
+    "mode": "rect",
+    "size": [
+      382,
+      404
+    ],
+    "caption": "TOOLS"
+  },
+  {
+    "name": "laptop_dashboard",
+    "file": "laptop_dashboard_cut.png",
+    "mode": "rect",
+    "size": [
+      444,
+      432
+    ],
+    "caption": ""
+  },
+  {
+    "name": "magnifier_alpha",
+    "file": "magnifier_alpha_cut.png",
+    "mode": "contour",
+    "size": [
+      366,
+      367
+    ],
+    "caption": ""
+  },
+  {
+    "name": "desk_v2_20s",
+    "file": "desk_v2_20s_cut.png",
+    "mode": "rect",
+    "size": [
+      401,
+      679
+    ],
+    "caption": ""
+  },
+  {
+    "name": "calculator_and_pen_subject",
+    "file": "calculator_and_pen_subject_cut.png",
+    "mode": "contour",
+    "size": [
+      318,
+      385
+    ],
+    "caption": ""
+  }
+]

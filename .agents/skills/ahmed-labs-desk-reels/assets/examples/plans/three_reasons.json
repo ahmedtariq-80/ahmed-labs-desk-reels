@@ -1,0 +1,9 @@
+{"title": "Script 1 - Three reasons nobody reads your ad",
+ "beats": [
+  {"type": "hook", "say": "Three reasons nobody reads your ad.", "lines": ["Three reasons", "nobody reads your ad"], "icon": ["ad"]},
+  {"type": "list", "say": "One: the headline hides the promise. Two: the picture says nothing. Three: the button asks for too much.",
+   "items": [{"text": "HEADLINE", "icon": ["headline"]}, {"text": "PICTURE", "icon": ["picture"]}, {"text": "BUTTON", "icon": ["button"]}]},
+  {"type": "flow", "say": "Fix one thing today. Make the promise obvious. Then test it.",
+   "steps": [{"text": "FIX ONE THING", "icon": ["fix"]}, {"text": "MAKE IT OBVIOUS", "icon": ["clear"]}, {"text": "TEST IT", "icon": ["test"]}]},
+  {"type": "cta", "say": "Save this, and send me your ad.", "texts": ["DM 'AUDIT'", "AHMED LABS"], "icon": ["send"]}
+ ]}

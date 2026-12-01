@@ -1,0 +1,8 @@
+{"title": "Script 2 - Features tell. Benefits sell.",
+ "beats": [
+  {"type": "hook", "say": "Features tell. Benefits sell.", "lines": ["Features tell.", "Benefits sell."], "icon": ["benefit"]},
+  {"type": "columns", "say": "A feature says what it is. A benefit says what you get.",
+   "left": ["FEATURE", "WHAT IT IS"], "right": ["BENEFIT", "WHAT YOU GET"], "icons": [["features"], ["benefit"]]},
+  {"type": "example", "say": "Nobody wants a ladder. They want the roof fixed.", "label": "THE ROOF", "sub": "NOT THE LADDER", "icon": ["roof"]},
+  {"type": "cta", "say": "Rewrite one feature as a benefit today.", "texts": ["DM 'AUDIT'", "AHMED LABS"], "icon": ["send"]}
+ ]}

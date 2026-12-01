@@ -1,0 +1,22 @@
+[
+  {
+    "name": "phone_cutout",
+    "file": "phone_cutout_cut.png",
+    "mode": "contour",
+    "size": [
+      366,
+      678
+    ],
+    "caption": ""
+  },
+  {
+    "name": "target_cutout",
+    "file": "target_cutout_cut.png",
+    "mode": "contour",
+    "size": [
+      366,
+      368
+    ],
+    "caption": ""
+  }
+]

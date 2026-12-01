@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@theme {
+  --color-tealBrand: #0D9488;
+  --color-paperStock: #F5F2EB;
+  --color-inkBlack: #111111;
+}

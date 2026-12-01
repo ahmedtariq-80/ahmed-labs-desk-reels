@@ -1,0 +1,5 @@
+pillow>=10
+numpy
+scipy
+cairosvg
+# optional: opencv-python-headless (straight scissor cuts, --subject), rembg, ffmpeg on PATH

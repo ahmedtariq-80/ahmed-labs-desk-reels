@@ -1,0 +1,542 @@
+{
+  "text": "Looks premium, still won't sell. Why? Here's an ad that makes one promise. Know your numbers before you guess. Clear, calm, nice. But the button says learn more. Two words, zero direction. Swap them for see what to ask and the reader knows exactly what happens next. One promise, one audience, one clear next step. Save that. Try it on your next ad. And if you get stuck, send it to me.",
+  "language": "en",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.22,
+      "text": "Looks premium, still won't sell.",
+      "words": [
+        {
+          "word": "Looks",
+          "start": 0.0,
+          "end": 0.44,
+          "confidence": 0.485
+        },
+        {
+          "word": "premium,",
+          "start": 0.44,
+          "end": 1.0,
+          "confidence": 0.988
+        },
+        {
+          "word": "still",
+          "start": 1.66,
+          "end": 2.62,
+          "confidence": 0.53
+        },
+        {
+          "word": "won't",
+          "start": 2.62,
+          "end": 2.96,
+          "confidence": 0.994
+        },
+        {
+          "word": "sell.",
+          "start": 2.96,
+          "end": 3.22,
+          "confidence": 0.999
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 3.98,
+      "end": 4.2,
+      "text": "Why?",
+      "words": [
+        {
+          "word": "Why?",
+          "start": 3.98,
+          "end": 4.2,
+          "confidence": 0.951
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.0,
+      "end": 6.8,
+      "text": "Here's an ad that makes one promise.",
+      "words": [
+        {
+          "word": "Here's",
+          "start": 5.0,
+          "end": 5.46,
+          "confidence": 0.974
+        },
+        {
+          "word": "an",
+          "start": 5.46,
+          "end": 5.58,
+          "confidence": 0.98
+        },
+        {
+          "word": "ad",
+          "start": 5.58,
+          "end": 5.72,
+          "confidence": 0.973
+        },
+        {
+          "word": "that",
+          "start": 5.72,
+          "end": 5.88,
+          "confidence": 0.995
+        },
+        {
+          "word": "makes",
+          "start": 5.88,
+          "end": 6.02,
+          "confidence": 0.994
+        },
+        {
+          "word": "one",
+          "start": 6.02,
+          "end": 6.38,
+          "confidence": 0.93
+        },
+        {
+          "word": "promise.",
+          "start": 6.38,
+          "end": 6.8,
+          "confidence": 0.985
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 7.54,
+      "end": 9.24,
+      "text": "Know your numbers before you guess.",
+      "words": [
+        {
+          "word": "Know",
+          "start": 7.54,
+          "end": 7.68,
+          "confidence": 0.957
+        },
+        {
+          "word": "your",
+          "start": 7.68,
+          "end": 7.88,
+          "confidence": 0.997
+        },
+        {
+          "word": "numbers",
+          "start": 7.88,
+          "end": 8.22,
+          "confidence": 0.996
+        },
+        {
+          "word": "before",
+          "start": 8.22,
+          "end": 8.72,
+          "confidence": 0.996
+        },
+        {
+          "word": "you",
+          "start": 8.72,
+          "end": 9.0,
+          "confidence": 0.997
+        },
+        {
+          "word": "guess.",
+          "start": 9.0,
+          "end": 9.24,
+          "confidence": 0.989
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 10.12,
+      "end": 11.92,
+      "text": "Clear, calm, nice.",
+      "words": [
+        {
+          "word": "Clear,",
+          "start": 10.12,
+          "end": 10.26,
+          "confidence": 0.97
+        },
+        {
+          "word": "calm,",
+          "start": 10.92,
+          "end": 11.1,
+          "confidence": 0.97
+        },
+        {
+          "word": "nice.",
+          "start": 11.62,
+          "end": 11.92,
+          "confidence": 0.991
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 12.58,
+      "end": 14.4,
+      "text": "But the button says learn more.",
+      "words": [
+        {
+          "word": "But",
+          "start": 12.58,
+          "end": 12.72,
+          "confidence": 0.995
+        },
+        {
+          "word": "the",
+          "start": 12.72,
+          "end": 12.84,
+          "confidence": 0.989
+        },
+        {
+          "word": "button",
+          "start": 12.84,
+          "end": 13.12,
+          "confidence": 0.986
+        },
+        {
+          "word": "says",
+          "start": 13.12,
+          "end": 13.48,
+          "confidence": 0.996
+        },
+        {
+          "word": "learn",
+          "start": 13.48,
+          "end": 13.96,
+          "confidence": 0.386
+        },
+        {
+          "word": "more.",
+          "start": 13.96,
+          "end": 14.4,
+          "confidence": 0.999
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 14.96,
+      "end": 16.86,
+      "text": "Two words, zero direction.",
+      "words": [
+        {
+          "word": "Two",
+          "start": 14.96,
+          "end": 15.16,
+          "confidence": 0.96
+        },
+        {
+          "word": "words,",
+          "start": 15.16,
+          "end": 15.5,
+          "confidence": 0.996
+        },
+        {
+          "word": "zero",
+          "start": 16.18,
+          "end": 16.4,
+          "confidence": 0.942
+        },
+        {
+          "word": "direction.",
+          "start": 16.4,
+          "end": 16.86,
+          "confidence": 0.984
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 17.5,
+      "end": 19.64,
+      "text": "Swap them for see what to ask",
+      "words": [
+        {
+          "word": "Swap",
+          "start": 17.5,
+          "end": 17.86,
+          "confidence": 0.934
+        },
+        {
+          "word": "them",
+          "start": 17.86,
+          "end": 18.0,
+          "confidence": 0.999
+        },
+        {
+          "word": "for",
+          "start": 18.0,
+          "end": 18.3,
+          "confidence": 0.985
+        },
+        {
+          "word": "see",
+          "start": 18.3,
+          "end": 18.82,
+          "confidence": 0.335
+        },
+        {
+          "word": "what",
+          "start": 18.82,
+          "end": 19.0,
+          "confidence": 0.995
+        },
+        {
+          "word": "to",
+          "start": 19.0,
+          "end": 19.18,
+          "confidence": 0.996
+        },
+        {
+          "word": "ask",
+          "start": 19.18,
+          "end": 19.64,
+          "confidence": 0.999
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 19.64,
+      "end": 22.02,
+      "text": "and the reader knows exactly what happens next.",
+      "words": [
+        {
+          "word": "and",
+          "start": 19.64,
+          "end": 19.96,
+          "confidence": 0.616
+        },
+        {
+          "word": "the",
+          "start": 19.96,
+          "end": 20.08,
+          "confidence": 0.995
+        },
+        {
+          "word": "reader",
+          "start": 20.08,
+          "end": 20.26,
+          "confidence": 0.989
+        },
+        {
+          "word": "knows",
+          "start": 20.26,
+          "end": 20.5,
+          "confidence": 0.998
+        },
+        {
+          "word": "exactly",
+          "start": 20.5,
+          "end": 21.08,
+          "confidence": 0.999
+        },
+        {
+          "word": "what",
+          "start": 21.08,
+          "end": 21.42,
+          "confidence": 0.999
+        },
+        {
+          "word": "happens",
+          "start": 21.42,
+          "end": 21.74,
+          "confidence": 0.996
+        },
+        {
+          "word": "next.",
+          "start": 21.74,
+          "end": 22.02,
+          "confidence": 0.999
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 22.72,
+      "end": 26.0,
+      "text": "One promise, one audience, one clear next step.",
+      "words": [
+        {
+          "word": "One",
+          "start": 22.72,
+          "end": 22.84,
+          "confidence": 0.994
+        },
+        {
+          "word": "promise,",
+          "start": 22.84,
+          "end": 23.26,
+          "confidence": 0.979
+        },
+        {
+          "word": "one",
+          "start": 23.74,
+          "end": 23.9,
+          "confidence": 0.997
+        },
+        {
+          "word": "audience,",
+          "start": 23.9,
+          "end": 24.32,
+          "confidence": 0.996
+        },
+        {
+          "word": "one",
+          "start": 24.74,
+          "end": 24.94,
+          "confidence": 0.997
+        },
+        {
+          "word": "clear",
+          "start": 24.94,
+          "end": 25.34,
+          "confidence": 0.999
+        },
+        {
+          "word": "next",
+          "start": 25.34,
+          "end": 25.66,
+          "confidence": 0.972
+        },
+        {
+          "word": "step.",
+          "start": 25.66,
+          "end": 26.0,
+          "confidence": 0.998
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 26.56,
+      "end": 26.9,
+      "text": "Save that.",
+      "words": [
+        {
+          "word": "Save",
+          "start": 26.56,
+          "end": 26.68,
+          "confidence": 0.972
+        },
+        {
+          "word": "that.",
+          "start": 26.68,
+          "end": 26.9,
+          "confidence": 0.999
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 27.32,
+      "end": 28.28,
+      "text": "Try it on your next ad.",
+      "words": [
+        {
+          "word": "Try",
+          "start": 27.32,
+          "end": 27.5,
+          "confidence": 0.988
+        },
+        {
+          "word": "it",
+          "start": 27.5,
+          "end": 27.62,
+          "confidence": 0.999
+        },
+        {
+          "word": "on",
+          "start": 27.62,
+          "end": 27.7,
+          "confidence": 0.999
+        },
+        {
+          "word": "your",
+          "start": 27.7,
+          "end": 27.82,
+          "confidence": 0.995
+        },
+        {
+          "word": "next",
+          "start": 27.82,
+          "end": 28.02,
+          "confidence": 0.999
+        },
+        {
+          "word": "ad.",
+          "start": 28.02,
+          "end": 28.28,
+          "confidence": 0.992
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 28.28,
+      "end": 30.94,
+      "text": "And if you get stuck, send it to me.",
+      "words": [
+        {
+          "word": "And",
+          "start": 28.28,
+          "end": 28.88,
+          "confidence": 0.639
+        },
+        {
+          "word": "if",
+          "start": 28.88,
+          "end": 29.0,
+          "confidence": 0.946
+        },
+        {
+          "word": "you",
+          "start": 29.0,
+          "end": 29.08,
+          "confidence": 0.975
+        },
+        {
+          "word": "get",
+          "start": 29.08,
+          "end": 29.18,
+          "confidence": 0.993
+        },
+        {
+          "word": "stuck,",
+          "start": 29.18,
+          "end": 29.5,
+          "confidence": 0.994
+        },
+        {
+          "word": "send",
+          "start": 29.9,
+          "end": 30.52,
+          "confidence": 0.97
+        },
+        {
+          "word": "it",
+          "start": 30.52,
+          "end": 30.68,
+          "confidence": 0.997
+        },
+        {
+          "word": "to",
+          "start": 30.68,
+          "end": 30.8,
+          "confidence": 0.997
+        },
+        {
+          "word": "me.",
+          "start": 30.8,
+          "end": 30.94,
+          "confidence": 0.997
+        }
+      ]
+    }
+  ]
+}
