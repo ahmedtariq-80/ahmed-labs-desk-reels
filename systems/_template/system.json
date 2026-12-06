@@ -1,0 +1,12 @@
+{
+  "name": "example_system",
+  "displayName": "Example Video System",
+  "description": "Template manifest for adding a new video style to the AHMED LABS studio.",
+  "compositionId": "ActiveExampleReel",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "builder": "engine/build_reel.py",
+  "cutout": null,
+  "skill": ".agents/skills/<your-skill-name>/SKILL.md"
+}

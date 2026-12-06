@@ -12,6 +12,6 @@
     "forceConsistentCasingInFileNames": true,
     "noUnusedLocals": true
   },
-  "include": ["src/**/*"],
+  "include": ["src/**/*", "systems/**/ui/**/*"],
   "exclude": ["remotion.config.ts", "OpenMontage"]
 }

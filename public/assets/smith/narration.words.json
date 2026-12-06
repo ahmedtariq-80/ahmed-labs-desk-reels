@@ -1,0 +1,290 @@
+{
+  "text": "This weird circle runs every antenna. Why? At high frequency, complex math causes reflections and power loss. Raw equations are hard to see, and slow to tune. The Smith Chart matches impedance for zero reflection. Visualize impedance. Match fifty ohms. Maximize power in 5G and radar.",
+  "language": "en",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.1,
+      "end": 20.402,
+      "text": "This weird circle runs every antenna. Why? At high frequency, complex math causes reflections and power loss. Raw equations are hard to see, and slow to tune. The Smith Chart matches impedance for zero reflection. Visualize impedance. Match fifty ohms. Maximize power in 5G and radar.",
+      "words": [
+        {
+          "word": "This",
+          "start": 0.1,
+          "end": 0.386,
+          "confidence": 1.0
+        },
+        {
+          "word": "weird",
+          "start": 0.4,
+          "end": 0.673,
+          "confidence": 1.0
+        },
+        {
+          "word": "circle",
+          "start": 0.686,
+          "end": 1.129,
+          "confidence": 1.0
+        },
+        {
+          "word": "runs",
+          "start": 1.142,
+          "end": 1.442,
+          "confidence": 1.0
+        },
+        {
+          "word": "every",
+          "start": 1.454,
+          "end": 1.714,
+          "confidence": 1.0
+        },
+        {
+          "word": "antenna",
+          "start": 1.728,
+          "end": 2.262,
+          "confidence": 1.0
+        },
+        {
+          "word": "Why",
+          "start": 2.641,
+          "end": 3.006,
+          "confidence": 1.0
+        },
+        {
+          "word": "At",
+          "start": 3.383,
+          "end": 3.565,
+          "confidence": 1.0
+        },
+        {
+          "word": "high",
+          "start": 3.579,
+          "end": 3.787,
+          "confidence": 1.0
+        },
+        {
+          "word": "frequency",
+          "start": 3.8,
+          "end": 4.477,
+          "confidence": 1.0
+        },
+        {
+          "word": "complex",
+          "start": 4.581,
+          "end": 5.024,
+          "confidence": 1.0
+        },
+        {
+          "word": "math",
+          "start": 5.037,
+          "end": 5.323,
+          "confidence": 1.0
+        },
+        {
+          "word": "causes",
+          "start": 5.336,
+          "end": 5.766,
+          "confidence": 1.0
+        },
+        {
+          "word": "reflections",
+          "start": 5.779,
+          "end": 6.378,
+          "confidence": 1.0
+        },
+        {
+          "word": "and",
+          "start": 6.391,
+          "end": 6.482,
+          "confidence": 1.0
+        },
+        {
+          "word": "power",
+          "start": 6.495,
+          "end": 6.847,
+          "confidence": 1.0
+        },
+        {
+          "word": "loss",
+          "start": 6.86,
+          "end": 7.316,
+          "confidence": 1.0
+        },
+        {
+          "word": "Raw",
+          "start": 7.693,
+          "end": 7.966,
+          "confidence": 1.0
+        },
+        {
+          "word": "equations",
+          "start": 7.98,
+          "end": 8.54,
+          "confidence": 1.0
+        },
+        {
+          "word": "are",
+          "start": 8.553,
+          "end": 8.657,
+          "confidence": 1.0
+        },
+        {
+          "word": "hard",
+          "start": 8.67,
+          "end": 9.009,
+          "confidence": 1.0
+        },
+        {
+          "word": "to",
+          "start": 9.021,
+          "end": 9.101,
+          "confidence": 1.0
+        },
+        {
+          "word": "see",
+          "start": 9.086,
+          "end": 9.477,
+          "confidence": 1.0
+        },
+        {
+          "word": "and",
+          "start": 9.738,
+          "end": 9.829,
+          "confidence": 1.0
+        },
+        {
+          "word": "slow",
+          "start": 9.842,
+          "end": 10.115,
+          "confidence": 1.0
+        },
+        {
+          "word": "to",
+          "start": 10.128,
+          "end": 10.232,
+          "confidence": 1.0
+        },
+        {
+          "word": "tune",
+          "start": 10.245,
+          "end": 10.675,
+          "confidence": 1.0
+        },
+        {
+          "word": "The",
+          "start": 11.053,
+          "end": 11.261,
+          "confidence": 1.0
+        },
+        {
+          "word": "Smith",
+          "start": 11.274,
+          "end": 11.586,
+          "confidence": 1.0
+        },
+        {
+          "word": "Chart",
+          "start": 11.6,
+          "end": 11.912,
+          "confidence": 1.0
+        },
+        {
+          "word": "matches",
+          "start": 11.925,
+          "end": 12.342,
+          "confidence": 1.0
+        },
+        {
+          "word": "impedance",
+          "start": 12.355,
+          "end": 12.915,
+          "confidence": 1.0
+        },
+        {
+          "word": "for",
+          "start": 12.928,
+          "end": 13.084,
+          "confidence": 1.0
+        },
+        {
+          "word": "zero",
+          "start": 13.097,
+          "end": 13.488,
+          "confidence": 1.0
+        },
+        {
+          "word": "reflection",
+          "start": 13.501,
+          "end": 14.087,
+          "confidence": 1.0
+        },
+        {
+          "word": "Visualize",
+          "start": 14.464,
+          "end": 15.102,
+          "confidence": 1.0
+        },
+        {
+          "word": "impedance",
+          "start": 15.115,
+          "end": 15.792,
+          "confidence": 1.0
+        },
+        {
+          "word": "Match",
+          "start": 16.17,
+          "end": 16.483,
+          "confidence": 1.0
+        },
+        {
+          "word": "fifty",
+          "start": 16.495,
+          "end": 16.834,
+          "confidence": 1.0
+        },
+        {
+          "word": "ohms",
+          "start": 16.847,
+          "end": 17.264,
+          "confidence": 1.0
+        },
+        {
+          "word": "Maximize",
+          "start": 17.641,
+          "end": 18.305,
+          "confidence": 1.0
+        },
+        {
+          "word": "power",
+          "start": 18.318,
+          "end": 18.709,
+          "confidence": 1.0
+        },
+        {
+          "word": "in",
+          "start": 18.722,
+          "end": 18.878,
+          "confidence": 1.0
+        },
+        {
+          "word": "5G",
+          "start": 18.891,
+          "end": 19.659,
+          "confidence": 1.0
+        },
+        {
+          "word": "and",
+          "start": 19.711,
+          "end": 19.867,
+          "confidence": 1.0
+        },
+        {
+          "word": "radar",
+          "start": 19.881,
+          "end": 20.402,
+          "confidence": 1.0
+        }
+      ]
+    }
+  ]
+}

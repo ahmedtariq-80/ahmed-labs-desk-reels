@@ -1,0 +1,2529 @@
+{
+  "fpsObj": 12,
+  "frameWidth": 1080,
+  "frameHeight": 1920,
+  "items": [
+    {
+      "id": "smith_cutout",
+      "src": "assets/smith/cutouts/smith_chart_cut.png",
+      "width": 380,
+      "height": 381,
+      "startSec": 0.3,
+      "exitSec": 3.05,
+      "entry": {
+        "style": "toss",
+        "angle": 179.17,
+        "states": [
+          {
+            "x": 11.85,
+            "y": 860.66,
+            "rot": 8.5,
+            "scale": 1.0764,
+            "lift": 0.6367
+          },
+          {
+            "x": 198.17,
+            "y": 859.17,
+            "rot": 2.56,
+            "scale": 1.0415,
+            "lift": 0.3456
+          },
+          {
+            "x": 353.58,
+            "y": 885.07,
+            "rot": -1.35,
+            "scale": 1.0124,
+            "lift": 0.1034
+          },
+          {
+            "x": 420.0,
+            "y": 900.0,
+            "rot": -1.8,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 420.0,
+            "y": 900.0,
+            "rot": -1.8,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 423.6,
+            "y": 899.95,
+            "rot": -2.25,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 418.74,
+            "y": 900.02,
+            "rot": -1.8,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 420.71,
+            "y": 900.98,
+            "rot": -1.76,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": {
+        "angle": 200.93,
+        "states": [
+          {
+            "x": 422.8,
+            "y": 901.07,
+            "rot": -1.8,
+            "scale": 1.01,
+            "lift": 0.25,
+            "hidden": false
+          },
+          {
+            "x": 358.83,
+            "y": 868.13,
+            "rot": -2.84,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 260.27,
+            "y": 818.93,
+            "rot": -4.52,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 96.33,
+            "y": 748.85,
+            "rot": -7.23,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": -113.19,
+            "y": 682.86,
+            "rot": -10.57,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": -220.0,
+            "y": 655.21,
+            "rot": -12.24,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "hook_why",
+      "src": "assets/smith/strips/why.png",
+      "width": 178,
+      "height": 92,
+      "startSec": 2.55,
+      "exitSec": 3.05,
+      "entry": {
+        "style": "flick",
+        "angle": 295.89,
+        "states": [
+          {
+            "x": 945.19,
+            "y": 468.87,
+            "rot": 12.02,
+            "scale": 1.028,
+            "lift": 0.4661
+          },
+          {
+            "x": 808.16,
+            "y": 781.41,
+            "rot": 3.36,
+            "scale": 1.0076,
+            "lift": 0.127
+          },
+          {
+            "x": 760.0,
+            "y": 900.0,
+            "rot": 1.5,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 760.0,
+            "y": 900.0,
+            "rot": 1.5,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 756.64,
+            "y": 906.93,
+            "rot": 1.01,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 761.18,
+            "y": 897.58,
+            "rot": 1.5,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 759.52,
+            "y": 900.96,
+            "rot": 1.39,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": {
+        "angle": 194.98,
+        "states": [
+          {
+            "x": 760,
+            "y": 900,
+            "rot": 1.5,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 762.9,
+            "y": 900.78,
+            "rot": 1.5,
+            "scale": 1.01,
+            "lift": 0.25,
+            "hidden": false
+          },
+          {
+            "x": 669.32,
+            "y": 886.87,
+            "rot": 0.64,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 524.9,
+            "y": 863.35,
+            "rot": -0.75,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 293.93,
+            "y": 811.23,
+            "rot": -3.0,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 17.3,
+            "y": 718.57,
+            "rot": -5.77,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": -119.0,
+            "y": 664.73,
+            "rot": -7.15,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "high_freq",
+      "src": "assets/smith/strips/high_freq.png",
+      "width": 337,
+      "height": 80,
+      "startSec": 3.55,
+      "exitSec": 14.05,
+      "entry": {
+        "style": "slide",
+        "angle": 230.19,
+        "states": [
+          {
+            "x": -27.79,
+            "y": 59.89,
+            "rot": -5.21,
+            "scale": 1.0231,
+            "lift": 0.7707
+          },
+          {
+            "x": 60.5,
+            "y": 170.21,
+            "rot": -2.81,
+            "scale": 1.0172,
+            "lift": 0.5734
+          },
+          {
+            "x": 161.86,
+            "y": 290.74,
+            "rot": -2.85,
+            "scale": 1.0106,
+            "lift": 0.3534
+          },
+          {
+            "x": 245.03,
+            "y": 385.42,
+            "rot": -1.0,
+            "scale": 1.0053,
+            "lift": 0.1775
+          },
+          {
+            "x": 301.68,
+            "y": 448.59,
+            "rot": -1.03,
+            "scale": 1.0018,
+            "lift": 0.059
+          },
+          {
+            "x": 330.0,
+            "y": 480.0,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 330.0,
+            "y": 480.0,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 335.56,
+            "y": 486.67,
+            "rot": -0.25,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 328.05,
+            "y": 477.66,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 330.9,
+            "y": 480.62,
+            "rot": -0.52,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": {
+        "angle": 13.04,
+        "states": [
+          {
+            "x": 330,
+            "y": 480,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 330,
+            "y": 480,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 330,
+            "y": 480,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 330,
+            "y": 480,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 330,
+            "y": 480,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 330,
+            "y": 480,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 330,
+            "y": 480,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 330,
+            "y": 480,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 330,
+            "y": 480,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 330,
+            "y": 480,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 327.08,
+            "y": 479.32,
+            "rot": -0.9,
+            "scale": 1.01,
+            "lift": 0.25,
+            "hidden": false
+          },
+          {
+            "x": 427.45,
+            "y": 490.74,
+            "rot": -1.76,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 582.74,
+            "y": 510.64,
+            "rot": -3.15,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 831.61,
+            "y": 557.97,
+            "rot": -5.4,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1130.79,
+            "y": 646.99,
+            "rot": -8.17,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1278.5,
+            "y": 699.61,
+            "rot": -9.55,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "complex_math",
+      "src": "assets/smith/strips/complex_math.png",
+      "width": 306,
+      "height": 80,
+      "startSec": 4.55,
+      "exitSec": 14.05,
+      "entry": {
+        "style": "slide",
+        "angle": 181.98,
+        "states": [
+          {
+            "x": 28.38,
+            "y": 463.9,
+            "rot": 6.19,
+            "scale": 1.0231,
+            "lift": 0.7707
+          },
+          {
+            "x": 228.63,
+            "y": 475.04,
+            "rot": 3.18,
+            "scale": 1.0166,
+            "lift": 0.5536
+          },
+          {
+            "x": 404.39,
+            "y": 480.13,
+            "rot": 1.96,
+            "scale": 1.0109,
+            "lift": 0.3632
+          },
+          {
+            "x": 610.09,
+            "y": 481.02,
+            "rot": 2.08,
+            "scale": 1.0042,
+            "lift": 0.1405
+          },
+          {
+            "x": 712.36,
+            "y": 480.25,
+            "rot": 0.87,
+            "scale": 1.0009,
+            "lift": 0.0299
+          },
+          {
+            "x": 748.62,
+            "y": 480.3,
+            "rot": 1.28,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 736.98,
+            "y": 479.9,
+            "rot": 0.8,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 740.11,
+            "y": 479.44,
+            "rot": 0.99,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": {
+        "angle": 24.43,
+        "states": [
+          {
+            "x": 740,
+            "y": 480,
+            "rot": 0.8,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 740,
+            "y": 480,
+            "rot": 0.8,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 740,
+            "y": 480,
+            "rot": 0.8,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 737.27,
+            "y": 478.76,
+            "rot": 0.8,
+            "scale": 1.01,
+            "lift": 0.25,
+            "hidden": false
+          },
+          {
+            "x": 792.48,
+            "y": 503.35,
+            "rot": 3.74,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 876.41,
+            "y": 540.81,
+            "rot": 8.44,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1012.55,
+            "y": 602.22,
+            "rot": 16.08,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1179.61,
+            "y": 678.92,
+            "rot": 25.48,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1263.0,
+            "y": 717.56,
+            "rot": 30.18,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "reflections",
+      "src": "assets/smith/strips/reflections.png",
+      "width": 273,
+      "height": 78,
+      "startSec": 5.75,
+      "exitSec": 14.05,
+      "entry": {
+        "style": "toss",
+        "angle": 127.42,
+        "states": [
+          {
+            "x": 57.89,
+            "y": 1050.45,
+            "rot": 15.18,
+            "scale": 1.0767,
+            "lift": 0.6391
+          },
+          {
+            "x": 214.15,
+            "y": 842.76,
+            "rot": 5.65,
+            "scale": 1.04,
+            "lift": 0.3333
+          },
+          {
+            "x": 317.63,
+            "y": 654.91,
+            "rot": 0.43,
+            "scale": 1.0101,
+            "lift": 0.0838
+          },
+          {
+            "x": 350.0,
+            "y": 590.0,
+            "rot": -0.7,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 350.0,
+            "y": 590.0,
+            "rot": -0.7,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 351.28,
+            "y": 588.33,
+            "rot": -0.8,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 349.55,
+            "y": 590.59,
+            "rot": -0.7,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 349.13,
+            "y": 591.05,
+            "rot": -1.06,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": {
+        "angle": 26.23,
+        "states": [
+          {
+            "x": 350,
+            "y": 590,
+            "rot": -0.7,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 350,
+            "y": 590,
+            "rot": -0.7,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 350,
+            "y": 590,
+            "rot": -0.7,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 350,
+            "y": 590,
+            "rot": -0.7,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 350,
+            "y": 590,
+            "rot": -0.7,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 350,
+            "y": 590,
+            "rot": -0.7,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 350,
+            "y": 590,
+            "rot": -0.7,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 347.31,
+            "y": 588.67,
+            "rot": -0.7,
+            "scale": 1.01,
+            "lift": 0.25,
+            "hidden": false
+          },
+          {
+            "x": 433.91,
+            "y": 645.83,
+            "rot": 1.93,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 569.55,
+            "y": 732.35,
+            "rot": 6.13,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 797.64,
+            "y": 857.36,
+            "rot": 12.97,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1094.11,
+            "y": 979.28,
+            "rot": 21.38,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1246.5,
+            "y": 1031.81,
+            "rot": 25.58,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "power_loss",
+      "src": "assets/smith/strips/power_loss.png",
+      "width": 247,
+      "height": 78,
+      "startSec": 6.5,
+      "exitSec": 14.05,
+      "entry": {
+        "style": "toss",
+        "angle": 290.03,
+        "states": [
+          {
+            "x": 925.44,
+            "y": 193.42,
+            "rot": 26.27,
+            "scale": 1.0764,
+            "lift": 0.6364
+          },
+          {
+            "x": 854.47,
+            "y": 383.33,
+            "rot": 12.7,
+            "scale": 1.0417,
+            "lift": 0.3474
+          },
+          {
+            "x": 736.76,
+            "y": 555.86,
+            "rot": 2.01,
+            "scale": 1.0071,
+            "lift": 0.0588
+          },
+          {
+            "x": 710.0,
+            "y": 590.0,
+            "rot": 0.9,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 710.0,
+            "y": 590.0,
+            "rot": 0.9,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 708.46,
+            "y": 594.21,
+            "rot": 0.91,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 710.54,
+            "y": 588.53,
+            "rot": 0.9,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 711.42,
+            "y": 589.31,
+            "rot": 0.71,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": {
+        "angle": 22.98,
+        "states": [
+          {
+            "x": 710,
+            "y": 590,
+            "rot": 0.9,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 710,
+            "y": 590,
+            "rot": 0.9,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 710,
+            "y": 590,
+            "rot": 0.9,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 710,
+            "y": 590,
+            "rot": 0.9,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 707.24,
+            "y": 588.83,
+            "rot": 0.9,
+            "scale": 1.01,
+            "lift": 0.25,
+            "hidden": false
+          },
+          {
+            "x": 765.03,
+            "y": 605.89,
+            "rot": 2.38,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 852.42,
+            "y": 632.84,
+            "rot": 4.74,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 990.86,
+            "y": 685.07,
+            "rot": 8.58,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1153.91,
+            "y": 766.65,
+            "rot": 13.31,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1233.5,
+            "y": 812.01,
+            "rot": 15.67,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw_eq",
+      "src": "assets/smith/strips/raw_eq.png",
+      "width": 324,
+      "height": 78,
+      "startSec": 7.65,
+      "exitSec": 14.05,
+      "entry": {
+        "style": "drag",
+        "angle": 232.04,
+        "states": [
+          {
+            "x": -131.38,
+            "y": 281.61,
+            "rot": 4.67,
+            "scale": 1.0087,
+            "lift": 0.8677
+          },
+          {
+            "x": -54.28,
+            "y": 377.31,
+            "rot": 2.16,
+            "scale": 1.007,
+            "lift": 0.6986
+          },
+          {
+            "x": 6.96,
+            "y": 454.51,
+            "rot": 2.69,
+            "scale": 1.0056,
+            "lift": 0.5631
+          },
+          {
+            "x": 3.85,
+            "y": 450.56,
+            "rot": 2.05,
+            "scale": 1.0057,
+            "lift": 0.57
+          },
+          {
+            "x": 128.48,
+            "y": 611.76,
+            "rot": -0.6,
+            "scale": 1.0029,
+            "lift": 0.2896
+          },
+          {
+            "x": 214.81,
+            "y": 726.29,
+            "rot": -0.56,
+            "scale": 1.0009,
+            "lift": 0.0923
+          },
+          {
+            "x": 255.0,
+            "y": 780.0,
+            "rot": -0.8,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 255.0,
+            "y": 780.0,
+            "rot": -0.8,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 256.65,
+            "y": 782.11,
+            "rot": -1.47,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 254.42,
+            "y": 779.26,
+            "rot": -0.8,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 255.35,
+            "y": 780.39,
+            "rot": -1.1,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": {
+        "angle": 24.64,
+        "states": [
+          {
+            "x": 255,
+            "y": 780,
+            "rot": -0.8,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 780,
+            "rot": -0.8,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 780,
+            "rot": -0.8,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 780,
+            "rot": -0.8,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 780,
+            "rot": -0.8,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 780,
+            "rot": -0.8,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 780,
+            "rot": -0.8,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 780,
+            "rot": -0.8,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 780,
+            "rot": -0.8,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 252.27,
+            "y": 778.75,
+            "rot": -0.8,
+            "scale": 1.01,
+            "lift": 0.25,
+            "hidden": false
+          },
+          {
+            "x": 352.2,
+            "y": 836.46,
+            "rot": 0.27,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 508.8,
+            "y": 924.43,
+            "rot": 1.98,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 769.3,
+            "y": 1054.26,
+            "rot": 4.77,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1102.26,
+            "y": 1187.13,
+            "rot": 8.19,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1272.0,
+            "y": 1246.47,
+            "rot": 9.9,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard_to_see",
+      "src": "assets/smith/strips/hard_to_see.png",
+      "width": 322,
+      "height": 78,
+      "startSec": 8.65,
+      "exitSec": 14.05,
+      "entry": {
+        "style": "shuffle",
+        "angle": 176.54,
+        "states": [
+          {
+            "x": -52.19,
+            "y": 923.62,
+            "rot": -4.61,
+            "scale": 1.0276,
+            "lift": 0.6908
+          },
+          {
+            "x": 97.4,
+            "y": 915.89,
+            "rot": -0.69,
+            "scale": 1.0142,
+            "lift": 0.3556
+          },
+          {
+            "x": 206.49,
+            "y": 899.08,
+            "rot": 0.89,
+            "scale": 1.0044,
+            "lift": 0.1096
+          },
+          {
+            "x": 286.22,
+            "y": 888.11,
+            "rot": 1.0,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 268.38,
+            "y": 889.19,
+            "rot": 1.0,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 255.0,
+            "y": 890.0,
+            "rot": 1.0,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 254.37,
+            "y": 889.3,
+            "rot": 1.3,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": {
+        "angle": 22.61,
+        "states": [
+          {
+            "x": 255,
+            "y": 890,
+            "rot": 1.0,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 890,
+            "rot": 1.0,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 890,
+            "rot": 1.0,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 890,
+            "rot": 1.0,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 890,
+            "rot": 1.0,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 890,
+            "rot": 1.0,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 890,
+            "rot": 1.0,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 890,
+            "rot": 1.0,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 252.23,
+            "y": 888.85,
+            "rot": 1.0,
+            "scale": 1.01,
+            "lift": 0.25,
+            "hidden": false
+          },
+          {
+            "x": 356.48,
+            "y": 932.59,
+            "rot": 3.26,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 518.89,
+            "y": 1000.67,
+            "rot": 6.86,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 782.95,
+            "y": 1110.92,
+            "rot": 12.73,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1108.26,
+            "y": 1245.86,
+            "rot": 19.94,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1271.0,
+            "y": 1313.13,
+            "rot": 23.55,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "slow_tuning",
+      "src": "assets/smith/strips/slow_tuning.png",
+      "width": 298,
+      "height": 78,
+      "startSec": 9.8,
+      "exitSec": 14.05,
+      "entry": {
+        "style": "slide",
+        "angle": 340.58,
+        "states": [
+          {
+            "x": 1050.44,
+            "y": 706.3,
+            "rot": 3.12,
+            "scale": 1.0239,
+            "lift": 0.7964
+          },
+          {
+            "x": 808.77,
+            "y": 782.93,
+            "rot": 1.7,
+            "scale": 1.0168,
+            "lift": 0.5584
+          },
+          {
+            "x": 630.71,
+            "y": 846.88,
+            "rot": 0.02,
+            "scale": 1.0114,
+            "lift": 0.3807
+          },
+          {
+            "x": 428.18,
+            "y": 927.27,
+            "rot": -0.1,
+            "scale": 1.0053,
+            "lift": 0.1761
+          },
+          {
+            "x": 316.25,
+            "y": 974.08,
+            "rot": -0.43,
+            "scale": 1.0019,
+            "lift": 0.0624
+          },
+          {
+            "x": 255.0,
+            "y": 1000.0,
+            "rot": -0.6,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 248.02,
+            "y": 1002.46,
+            "rot": -1.13,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 257.44,
+            "y": 999.14,
+            "rot": -0.6,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 253.89,
+            "y": 1000.92,
+            "rot": -0.74,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": {
+        "angle": 19.99,
+        "states": [
+          {
+            "x": 255,
+            "y": 1000,
+            "rot": -0.6,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 1000,
+            "rot": -0.6,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 1000,
+            "rot": -0.6,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 1000,
+            "rot": -0.6,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 1000,
+            "rot": -0.6,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 255,
+            "y": 1000,
+            "rot": -0.6,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 252.18,
+            "y": 998.97,
+            "rot": -0.6,
+            "scale": 1.01,
+            "lift": 0.25,
+            "hidden": false
+          },
+          {
+            "x": 354.7,
+            "y": 1038.45,
+            "rot": 0.49,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 514.38,
+            "y": 1099.52,
+            "rot": 2.22,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 774.81,
+            "y": 1196.16,
+            "rot": 5.04,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1097.27,
+            "y": 1309.81,
+            "rot": 8.51,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1259.0,
+            "y": 1365.24,
+            "rot": 10.25,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "arrow_blue",
+      "src": "assets/smith/strips/arrow_blue.png",
+      "width": 176,
+      "height": 76,
+      "startSec": 11.0,
+      "exitSec": 14.05,
+      "entry": {
+        "style": "flick",
+        "angle": 238.91,
+        "states": [
+          {
+            "x": 199.09,
+            "y": 421.23,
+            "rot": 18.69,
+            "scale": 1.0304,
+            "lift": 0.507
+          },
+          {
+            "x": 445.23,
+            "y": 787.98,
+            "rot": 2.04,
+            "scale": 1.0068,
+            "lift": 0.1126
+          },
+          {
+            "x": 520.0,
+            "y": 890.0,
+            "rot": -0.5,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 520.0,
+            "y": 890.0,
+            "rot": -0.5,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 524.5,
+            "y": 897.46,
+            "rot": -0.85,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 518.43,
+            "y": 887.39,
+            "rot": -0.5,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 521.32,
+            "y": 890.78,
+            "rot": -0.77,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": {
+        "angle": 22.88,
+        "states": [
+          {
+            "x": 520,
+            "y": 890,
+            "rot": -0.5,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 520,
+            "y": 890,
+            "rot": -0.5,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 520,
+            "y": 890,
+            "rot": -0.5,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 520,
+            "y": 890,
+            "rot": -0.5,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 520,
+            "y": 890,
+            "rot": -0.5,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 517.24,
+            "y": 888.83,
+            "rot": -0.5,
+            "scale": 1.01,
+            "lift": 0.25,
+            "hidden": false
+          },
+          {
+            "x": 585.44,
+            "y": 924.21,
+            "rot": -1.84,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 690.71,
+            "y": 977.59,
+            "rot": -4.0,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 864.93,
+            "y": 1056.84,
+            "rot": -7.49,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1085.84,
+            "y": 1139.05,
+            "rot": -11.8,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1198.0,
+            "y": 1176.1,
+            "rot": -13.95,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "smith_chart",
+      "src": "assets/smith/strips/smith_chart.png",
+      "width": 271,
+      "height": 78,
+      "startSec": 11.25,
+      "exitSec": 14.05,
+      "entry": {
+        "style": "slide",
+        "angle": 59.23,
+        "states": [
+          {
+            "x": 1144.07,
+            "y": 1389.05,
+            "rot": 11.13,
+            "scale": 1.0241,
+            "lift": 0.8032
+          },
+          {
+            "x": 1043.07,
+            "y": 1239.63,
+            "rot": 6.62,
+            "scale": 1.0179,
+            "lift": 0.5964
+          },
+          {
+            "x": 936.45,
+            "y": 1057.46,
+            "rot": 3.34,
+            "scale": 1.0106,
+            "lift": 0.354
+          },
+          {
+            "x": 858.34,
+            "y": 903.33,
+            "rot": 2.59,
+            "scale": 1.0047,
+            "lift": 0.156
+          },
+          {
+            "x": 814.67,
+            "y": 811.3,
+            "rot": 0.9,
+            "scale": 1.0012,
+            "lift": 0.0395
+          },
+          {
+            "x": 800.0,
+            "y": 780.0,
+            "rot": 0.7,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 797.4,
+            "y": 775.63,
+            "rot": -0.04,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 800.91,
+            "y": 781.53,
+            "rot": 0.7,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 798.69,
+            "y": 779.49,
+            "rot": 1.07,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": {
+        "angle": 6.27,
+        "states": [
+          {
+            "x": 800,
+            "y": 780,
+            "rot": 0.7,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 800,
+            "y": 780,
+            "rot": 0.7,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 797.02,
+            "y": 779.67,
+            "rot": 0.7,
+            "scale": 1.01,
+            "lift": 0.25,
+            "hidden": false
+          },
+          {
+            "x": 844.26,
+            "y": 787.51,
+            "rot": -1.07,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 915.15,
+            "y": 798.9,
+            "rot": -3.89,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1030.73,
+            "y": 813.91,
+            "rot": -8.49,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1173.77,
+            "y": 825.19,
+            "rot": -14.14,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1245.5,
+            "y": 828.94,
+            "rot": -16.97,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "match_z",
+      "src": "assets/smith/strips/match_z.png",
+      "width": 352,
+      "height": 74,
+      "startSec": 11.9,
+      "exitSec": 14.05,
+      "entry": {
+        "style": "drag",
+        "angle": 146.65,
+        "states": [
+          {
+            "x": -29.59,
+            "y": 1422.1,
+            "rot": -3.18,
+            "scale": 1.0082,
+            "lift": 0.8183
+          },
+          {
+            "x": 110.94,
+            "y": 1321.62,
+            "rot": -1.26,
+            "scale": 1.0067,
+            "lift": 0.675
+          },
+          {
+            "x": 270.09,
+            "y": 1213.15,
+            "rot": -1.83,
+            "scale": 1.0052,
+            "lift": 0.5151
+          },
+          {
+            "x": 250.87,
+            "y": 1225.92,
+            "rot": -3.02,
+            "scale": 1.0053,
+            "lift": 0.5342
+          },
+          {
+            "x": 494.74,
+            "y": 1070.45,
+            "rot": -1.02,
+            "scale": 1.0029,
+            "lift": 0.2941
+          },
+          {
+            "x": 710.84,
+            "y": 941.88,
+            "rot": -1.0,
+            "scale": 1.0009,
+            "lift": 0.0855
+          },
+          {
+            "x": 800.0,
+            "y": 890.0,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 800.0,
+            "y": 890.0,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 802.06,
+            "y": 888.65,
+            "rot": -0.87,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 799.28,
+            "y": 890.47,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 801.22,
+            "y": 888.51,
+            "rot": -0.74,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": {
+        "angle": 22.03,
+        "states": [
+          {
+            "x": 800,
+            "y": 890,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0,
+            "hidden": false
+          },
+          {
+            "x": 797.22,
+            "y": 888.87,
+            "rot": -0.9,
+            "scale": 1.01,
+            "lift": 0.25,
+            "hidden": false
+          },
+          {
+            "x": 846.73,
+            "y": 914.28,
+            "rot": 0.68,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 921.95,
+            "y": 952.02,
+            "rot": 3.2,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1046.69,
+            "y": 1007.17,
+            "rot": 7.29,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1205.33,
+            "y": 1062.4,
+            "rot": 12.33,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1286.0,
+            "y": 1086.67,
+            "rot": 14.85,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "zero_refl",
+      "src": "assets/smith/strips/zero_refl.png",
+      "width": 296,
+      "height": 74,
+      "startSec": 13.08,
+      "exitSec": 14.05,
+      "entry": {
+        "style": "slide",
+        "angle": 267.64,
+        "states": [
+          {
+            "x": 748.49,
+            "y": 152.45,
+            "rot": 7.62,
+            "scale": 1.0238,
+            "lift": 0.795
+          },
+          {
+            "x": 747.95,
+            "y": 386.27,
+            "rot": 4.17,
+            "scale": 1.0173,
+            "lift": 0.5762
+          },
+          {
+            "x": 761.63,
+            "y": 646.38,
+            "rot": 2.6,
+            "scale": 1.01,
+            "lift": 0.3323
+          },
+          {
+            "x": 775.75,
+            "y": 793.69,
+            "rot": 2.12,
+            "scale": 1.0058,
+            "lift": 0.194
+          },
+          {
+            "x": 795.19,
+            "y": 960.67,
+            "rot": 0.92,
+            "scale": 1.0011,
+            "lift": 0.037
+          },
+          {
+            "x": 800.0,
+            "y": 1000.0,
+            "rot": 0.8,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 800.0,
+            "y": 1000.0,
+            "rot": 0.8,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 800.2,
+            "y": 1004.73,
+            "rot": 0.06,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 799.93,
+            "y": 998.35,
+            "rot": 0.8,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 800.47,
+            "y": 998.52,
+            "rot": 0.75,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": {
+        "angle": 21.37,
+        "states": [
+          {
+            "x": 797.21,
+            "y": 998.91,
+            "rot": 0.8,
+            "scale": 1.01,
+            "lift": 0.25,
+            "hidden": false
+          },
+          {
+            "x": 844.99,
+            "y": 1019.98,
+            "rot": 1.79,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 917.18,
+            "y": 1051.46,
+            "rot": 3.36,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1035.55,
+            "y": 1099.85,
+            "rot": 5.93,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1183.46,
+            "y": 1153.74,
+            "rot": 9.08,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": false
+          },
+          {
+            "x": 1258.0,
+            "y": 1179.2,
+            "rot": 10.66,
+            "scale": 1.02,
+            "lift": 0.35,
+            "hidden": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "step_1",
+      "src": "assets/smith/strips/step_1.png",
+      "width": 391,
+      "height": 82,
+      "startSec": 14.45,
+      "exitSec": null,
+      "entry": {
+        "style": "slide",
+        "angle": 204.21,
+        "states": [
+          {
+            "x": -87.32,
+            "y": 167.75,
+            "rot": 3.87,
+            "scale": 1.0247,
+            "lift": 0.8245
+          },
+          {
+            "x": 92.26,
+            "y": 240.02,
+            "rot": 1.18,
+            "scale": 1.0178,
+            "lift": 0.594
+          },
+          {
+            "x": 253.26,
+            "y": 312.84,
+            "rot": 1.5,
+            "scale": 1.0115,
+            "lift": 0.3835
+          },
+          {
+            "x": 398.45,
+            "y": 385.37,
+            "rot": -0.96,
+            "scale": 1.0057,
+            "lift": 0.1903
+          },
+          {
+            "x": 518.13,
+            "y": 448.36,
+            "rot": -0.74,
+            "scale": 1.0009,
+            "lift": 0.0295
+          },
+          {
+            "x": 545.31,
+            "y": 462.39,
+            "rot": -1.38,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 538.14,
+            "y": 459.16,
+            "rot": -0.8,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 539.97,
+            "y": 461.03,
+            "rot": -0.49,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": null
+    },
+    {
+      "id": "step_2",
+      "src": "assets/smith/strips/step_2.png",
+      "width": 365,
+      "height": 82,
+      "startSec": 16.15,
+      "exitSec": null,
+      "entry": {
+        "style": "shuffle",
+        "angle": 144.46,
+        "states": [
+          {
+            "x": 6.39,
+            "y": 929.59,
+            "rot": -9.76,
+            "scale": 1.0279,
+            "lift": 0.6987
+          },
+          {
+            "x": 237.61,
+            "y": 761.77,
+            "rot": -3.77,
+            "scale": 1.0156,
+            "lift": 0.3898
+          },
+          {
+            "x": 460.12,
+            "y": 615.61,
+            "rot": -1.05,
+            "scale": 1.0041,
+            "lift": 0.1021
+          },
+          {
+            "x": 592.68,
+            "y": 527.37,
+            "rot": 0.9,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 562.58,
+            "y": 548.87,
+            "rot": 0.9,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 540.0,
+            "y": 565.0,
+            "rot": 0.9,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 538.92,
+            "y": 564.82,
+            "rot": 1.17,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": null
+    },
+    {
+      "id": "step_3",
+      "src": "assets/smith/strips/step_3.png",
+      "width": 432,
+      "height": 82,
+      "startSec": 17.6,
+      "exitSec": null,
+      "entry": {
+        "style": "drag",
+        "angle": 17.11,
+        "states": [
+          {
+            "x": 1214.81,
+            "y": 882.25,
+            "rot": -3.18,
+            "scale": 1.0086,
+            "lift": 0.8601
+          },
+          {
+            "x": 1070.6,
+            "y": 842.31,
+            "rot": -3.4,
+            "scale": 1.0068,
+            "lift": 0.6783
+          },
+          {
+            "x": 983.68,
+            "y": 816.92,
+            "rot": -2.87,
+            "scale": 1.0057,
+            "lift": 0.5682
+          },
+          {
+            "x": 951.71,
+            "y": 807.28,
+            "rot": -2.85,
+            "scale": 1.0053,
+            "lift": 0.5276
+          },
+          {
+            "x": 762.12,
+            "y": 746.64,
+            "rot": -0.76,
+            "scale": 1.0029,
+            "lift": 0.2855
+          },
+          {
+            "x": 625.55,
+            "y": 699.92,
+            "rot": -1.11,
+            "scale": 1.0011,
+            "lift": 0.1101
+          },
+          {
+            "x": 540.0,
+            "y": 670.0,
+            "rot": -0.7,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 538.25,
+            "y": 669.46,
+            "rot": -0.75,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 540.61,
+            "y": 670.19,
+            "rot": -0.7,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 540.29,
+            "y": 669.21,
+            "rot": -0.41,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": null
+    },
+    {
+      "id": "antenna_cutout",
+      "src": "assets/smith/cutouts/antenna_cut.png",
+      "width": 270,
+      "height": 288,
+      "startSec": 18.0,
+      "exitSec": null,
+      "entry": {
+        "style": "toss",
+        "angle": 328.09,
+        "states": [
+          {
+            "x": 1036.0,
+            "y": 680.17,
+            "rot": -8.54,
+            "scale": 1.0799,
+            "lift": 0.666
+          },
+          {
+            "x": 808.26,
+            "y": 822.85,
+            "rot": -2.97,
+            "scale": 1.0411,
+            "lift": 0.3424
+          },
+          {
+            "x": 609.93,
+            "y": 904.92,
+            "rot": 0.44,
+            "scale": 1.0105,
+            "lift": 0.0874
+          },
+          {
+            "x": 540.0,
+            "y": 930.0,
+            "rot": 1.2,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 537.95,
+            "y": 931.27,
+            "rot": 1.91,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 540.72,
+            "y": 929.55,
+            "rot": 1.2,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 539.7,
+            "y": 930.95,
+            "rot": 1.59,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": null
+    },
+    {
+      "id": "no_guessing",
+      "src": "assets/smith/strips/no_guessing.png",
+      "width": 281,
+      "height": 80,
+      "startSec": 18.85,
+      "exitSec": null,
+      "entry": {
+        "style": "flick",
+        "angle": 206.79,
+        "states": [
+          {
+            "x": 99.72,
+            "y": 1055.89,
+            "rot": 21.09,
+            "scale": 1.0284,
+            "lift": 0.4737
+          },
+          {
+            "x": 275.94,
+            "y": 1151.37,
+            "rot": 1.51,
+            "scale": 1.0072,
+            "lift": 0.1199
+          },
+          {
+            "x": 335.0,
+            "y": 1185.0,
+            "rot": -1.0,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 341.47,
+            "y": 1188.27,
+            "rot": -0.9,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 332.74,
+            "y": 1183.86,
+            "rot": -1.0,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 335.73,
+            "y": 1185.03,
+            "rot": -1.17,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": null
+    },
+    {
+      "id": "5g_radar",
+      "src": "assets/smith/strips/5g_radar.png",
+      "width": 232,
+      "height": 80,
+      "startSec": 19.65,
+      "exitSec": null,
+      "entry": {
+        "style": "toss",
+        "angle": 264.66,
+        "states": [
+          {
+            "x": 530.87,
+            "y": 426.36,
+            "rot": 14.75,
+            "scale": 1.0737,
+            "lift": 0.6143
+          },
+          {
+            "x": 587.3,
+            "y": 824.38,
+            "rot": 6.22,
+            "scale": 1.0355,
+            "lift": 0.2958
+          },
+          {
+            "x": 683.13,
+            "y": 1071.33,
+            "rot": 2.19,
+            "scale": 1.0112,
+            "lift": 0.0936
+          },
+          {
+            "x": 735.0,
+            "y": 1185.0,
+            "rot": 0.9,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 735.0,
+            "y": 1185.0,
+            "rot": 0.9,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 735.31,
+            "y": 1188.33,
+            "rot": 0.76,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 734.89,
+            "y": 1183.83,
+            "rot": 0.9,
+            "scale": 1.0,
+            "lift": 0.0
+          },
+          {
+            "x": 736.4,
+            "y": 1184.93,
+            "rot": 0.62,
+            "scale": 1.0,
+            "lift": 0.0
+          }
+        ]
+      },
+      "exit": null
+    }
+  ]
+}

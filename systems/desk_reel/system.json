@@ -1,0 +1,12 @@
+{
+  "name": "desk_reel",
+  "displayName": "AHMED LABS Stop-Motion Desk Reel",
+  "description": "Top-down desk, hand-lettered paper strips, scissor-cut cutouts, 12 FPS stop-motion arrivals, and S/M/L/XL synced captions.",
+  "compositionId": "ActiveReel",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "builder": "engine/build_reel.py",
+  "cutout": "engine/printcut.py",
+  "skill": ".agents/skills/ahmed-labs-desk-reels/SKILL.md"
+}

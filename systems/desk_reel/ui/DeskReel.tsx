@@ -10,8 +10,8 @@ import {
   useDelayRender,
   useVideoConfig,
 } from "remotion";
-import { Badges } from "../components/Badges";
-import { getActiveWordAtFrame, useTimestamps } from "../utils/useTimestamps";
+import { Badges } from "../../../src/components/Badges";
+import { Captions, HookTitle } from "../../../src/components/Captions";
 
 interface MotionState {
   x: number;
@@ -78,16 +78,16 @@ const resolveDeskAssetPath = (): string | null => {
   return null;
 };
 
-const useMotionPlan = (): MotionPlanJson | null => {
+const useMotionPlan = (planPath: string): MotionPlanJson | null => {
   const { delayRender, continueRender } = useDelayRender();
-  const [handle] = useState(() => delayRender("Loading motion_plan.json"));
+  const [handle] = useState(() => delayRender(`Loading ${planPath}`));
   const [plan, setPlan] = useState<MotionPlanJson | null>(null);
 
   useEffect(() => {
     let cancelled = false;
     const load = async () => {
       try {
-        const res = await fetch(staticFile("assets/motion_plan.json"));
+        const res = await fetch(staticFile(planPath));
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const json = (await res.json()) as MotionPlanJson;
         if (!cancelled) setPlan(json);
@@ -101,7 +101,7 @@ const useMotionPlan = (): MotionPlanJson | null => {
     return () => {
       cancelled = true;
     };
-  }, [handle, continueRender]);
+  }, [planPath, handle, continueRender]);
 
   return plan;
 };
@@ -171,13 +171,25 @@ const MotionObject: React.FC<{
   );
 };
 
-export const DeskReel: React.FC = () => {
+export type DeskReelProps = {
+  motionPlanPath?: string;
+  wordsPath?: string;
+  audioPath?: string;
+  hookLine1?: string;
+  hookLine2?: string;
+  hookLine2DelaySec?: number;
+  hookEndSec?: number;
+};
+
+export const DeskReel: React.FC<DeskReelProps> = ({
+  motionPlanPath = "assets/motion_plan.json",
+  audioPath = "assets/narration.mp3",
+}) => {
   const frame = useCurrentFrame();
   const { durationInFrames, fps } = useVideoConfig();
   const [deskImgFailed, setDeskImgFailed] = useState(false);
 
-  const { data: timestamps } = useTimestamps("assets/narration.words.json", fps);
-  const motionPlan = useMotionPlan();
+  const motionPlan = useMotionPlan(motionPlanPath);
   const deskAsset = resolveDeskAssetPath();
 
   const tSec = frame / fps;
@@ -193,13 +205,10 @@ export const DeskReel: React.FC = () => {
     },
   );
 
-  const activeWord = getActiveWordAtFrame(timestamps.words, frame);
-  const showHookTitle = tSec < 4.75;
-
   return (
     <AbsoluteFill className="bg-inkBlack font-display text-inkBlack">
       {/* Voiceover */}
-      <Audio src={staticFile("assets/narration.mp3")} />
+      <Audio src={staticFile(audioPath)} />
 
       {/* 2.5D Overhead Camera Layer */}
       <AbsoluteFill
@@ -219,28 +228,8 @@ export const DeskReel: React.FC = () => {
           />
         )}
 
-        {/* Hook Title Text on Upper Cutting Mat (0.0s .. 4.75s) */}
-        {showHookTitle && (
-          <div
-            className="pointer-events-none absolute inset-x-0 flex flex-col items-center gap-2 text-center"
-            style={{ top: 430 }}
-          >
-            <div
-              className="font-display text-[46px] font-black uppercase tracking-wider text-white"
-              style={{ textShadow: "0 4px 12px rgba(0,0,0,0.55)" }}
-            >
-              LOOKS PREMIUM.
-            </div>
-            {tSec >= 1.66 && (
-              <div
-                className="font-display text-[64px] font-black uppercase leading-none tracking-tight text-white"
-                style={{ textShadow: "0 4px 14px rgba(0,0,0,0.6)" }}
-              >
-                STILL WON&apos;T SELL.
-              </div>
-            )}
-          </div>
-        )}
+        {/* Two-line hook, driven by public/assets/hook.json */}
+        <HookTitle tSec={tSec} />
 
         {/* 360-degree Stop-Motion Objects (no hands, on twos = 12 FPS) */}
         {motionPlan?.items.map((item) => (
@@ -253,22 +242,8 @@ export const DeskReel: React.FC = () => {
         ))}
       </AbsoluteFill>
 
-      {/* Borderless Bold White Single-Word Caption */}
-      {activeWord && (
-        <div
-          className="pointer-events-none absolute inset-x-0 z-40 flex justify-center"
-          style={{ top: 1510 }}
-        >
-          <span
-            className="font-display text-[50px] font-black tracking-tight text-white"
-            style={{
-              textShadow: "0 3px 12px rgba(0,0,0,0.8)",
-            }}
-          >
-            {activeWord.word}
-          </span>
-        </div>
-      )}
+      {/* Story-driven single-word captions, driven by public/assets/captions.json */}
+      <Captions tSec={tSec} />
 
       {/* Persistent Brand & Compliance Badges */}
       <Badges />

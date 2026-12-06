@@ -1,0 +1,70 @@
+{
+ "title": "Kids vs adults (structure test)",
+ "seed": 7,
+ "mode": "calm",
+ "hook": {
+  "small": "KIDS VS ADULTS",
+  "big": "WHO'S MORE CREATIVE?",
+  "at": "kids"
+ },
+ "beats": [
+  {
+   "role": "contrast",
+   "arrange": "columns_arrows",
+   "keyword": "ideas",
+   "items": [
+    {
+     "text": "KIDS",
+     "at": "kids#2"
+    },
+    {
+     "text": "PLAY",
+     "at": "play"
+    },
+    {
+     "text": "IDEAS",
+     "at": "ideas"
+    },
+    {
+     "text": "BUILD",
+     "at": "build"
+    },
+    {
+     "text": "ADULTS",
+     "at": "adults#2"
+    },
+    {
+     "text": "WORK",
+     "at": "work"
+    },
+    {
+     "text": "PRODUCTIVITY",
+     "at": "productivity"
+    },
+    {
+     "text": "MONEY",
+     "at": "money"
+    }
+   ]
+  },
+  {
+   "role": "question",
+   "arrange": "what_if",
+   "keyword": "what",
+   "items": [
+    {
+     "text": "KIDS",
+     "at": "but"
+    },
+    {
+     "text": "WHAT IF",
+     "at": "what"
+    },
+    {
+     "text": "ADULTS",
+     "at": "adults#3"
+    }
+   ]
+  }
+ ]
+}

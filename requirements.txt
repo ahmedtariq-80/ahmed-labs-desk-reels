@@ -1,0 +1,9 @@
+pillow>=10
+numpy
+scipy
+cairosvg
+edge-tts
+faster-whisper
+# Optional for advanced photo cutout modes (--subject / straight scissor cuts):
+# opencv-python-headless
+# rembg

@@ -1,0 +1,22 @@
+[
+  {
+    "name": "_smith_alpha",
+    "file": "_smith_alpha_cut.png",
+    "mode": "contour",
+    "size": [
+      410,
+      411
+    ],
+    "caption": ""
+  },
+  {
+    "name": "_antenna_alpha",
+    "file": "_antenna_alpha_cut.png",
+    "mode": "contour",
+    "size": [
+      283,
+      302
+    ],
+    "caption": ""
+  }
+]
