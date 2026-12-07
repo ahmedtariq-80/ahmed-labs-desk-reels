@@ -111,12 +111,16 @@ def keywords_from(text, top=4):
 
 # ------------------------------------------------------------------ icon -> printed, hand-wobbled picture
 def icon_png(name, color=(28, 28, 30), size=300, stroke=2.5):
-    import cairosvg
     svg = open(os.path.join(ensure_lucide(), name + ".svg"), encoding="utf-8").read()
     hexc = "#%02x%02x%02x" % tuple(color)
     svg = svg.replace("currentColor", hexc)
     svg = re.sub(r'stroke-width="[^"]*"', f'stroke-width="{stroke}"', svg, count=1)
-    png = cairosvg.svg2png(bytestring=svg.encode(), output_width=size, output_height=size)
+    try:
+        import cairosvg
+        png = cairosvg.svg2png(bytestring=svg.encode(), output_width=size, output_height=size)
+    except (ImportError, OSError):
+        import resvg_py
+        png = bytes(resvg_py.svg_to_bytes(svg_string=svg, width=size, height=size))
     im = Image.open(io.BytesIO(png)).convert("RGBA")
     return _wobble(im)
 
