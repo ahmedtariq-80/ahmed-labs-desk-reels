@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-OUT = Path(__file__).resolve().parents[2] / "public" / "assets" / "fx"
+OUT = Path(__file__).resolve().parents[3] / "public" / "assets" / "fx"
 OUT.mkdir(parents=True, exist_ok=True)
 rng = np.random.default_rng(11)
 for i in range(6):

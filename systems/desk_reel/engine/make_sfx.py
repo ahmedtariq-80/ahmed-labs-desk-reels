@@ -11,7 +11,7 @@ from pathlib import Path
 import numpy as np
 
 SR = 44100
-OUT = Path(__file__).resolve().parents[2] / "public" / "assets" / "sfx"
+OUT = Path(__file__).resolve().parents[3] / "public" / "assets" / "sfx"
 rng = np.random.default_rng(7)
 
 
