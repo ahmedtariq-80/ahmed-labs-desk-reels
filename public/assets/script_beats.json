@@ -35,6 +35,9 @@
           "text": "YOUR NUMBERS",
           "at": "numbers"
         }
+      ],
+      "visual": [
+        "promise"
       ]
     },
     {
@@ -53,6 +56,9 @@
           "text": "NICE",
           "at": "nice"
         }
+      ],
+      "visual": [
+        "quality"
       ]
     },
     {
@@ -83,6 +89,9 @@
           "text": "READER KNOWS",
           "at": "knows"
         }
+      ],
+      "visual": [
+        "button"
       ]
     },
     {
@@ -101,6 +110,9 @@
           "text": "ONE CLEAR NEXT STEP",
           "at": "clear#2"
         }
+      ],
+      "visual": [
+        "target"
       ]
     },
     {
@@ -119,6 +131,9 @@
           "text": "SEND IT TO ME",
           "at": "send"
         }
+      ],
+      "visual": [
+        "send"
       ]
     }
   ]

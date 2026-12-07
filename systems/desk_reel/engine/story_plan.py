@@ -23,15 +23,19 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[2]
+ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 import slipgen as sg          # noqa: E402
+try:
+    import visuals as vz      # noqa: E402  (Lucide icon library -> printed cut-outs; needs cairosvg + scipy)
+except Exception:             # keep strips-only mode working if the optional libs are missing
+    vz = None
 import motion as mp           # noqa: E402
 import story_engine as E      # noqa: E402
 
 FRAME_WH = (1080, 1920)
 # Strips live above the caption line (spec: captions at y=1330, nothing in the bottom 25%).
-SAFE_BOUNDS = (40, 340, 1040, 1250)
+SAFE_BOUNDS = (70, 340, 1010, 1250)
 CAPTION_BAND = (0, 1260, 1080, 1420)
 CAPTION_RECT = (220, 1290, 860, 1380)            # motion paths avoid flying through the caption
 H_STRIP = 82
@@ -71,6 +75,7 @@ def find_word(words, spec, after=0):
 class Sprites:
     def __init__(self, out_dir, root):
         self.dir, self.root, self.cache, self.images = out_dir, root, {}, {}
+        self.mult = 1.0                               # per-beat size multiplier (few items -> bigger strips)
         out_dir.mkdir(parents=True, exist_ok=True)
 
     def register_image(self, label, rel_path, width):
@@ -86,18 +91,19 @@ class Sprites:
             spr = sg.strip("" if kind == "arrow" else text, "black", cap=CAP, seed=zlib.crc32(text.encode()) % 9973,
                            height=H_STRIP, arrow=(kind == "arrow"), max_w=160 if kind == "arrow" else None)
             self.cache[key] = spr.size
-        return self.cache[key]
+        w, h = self.cache[key]
+        return (w * self.mult, h * self.mult) if kind != "image" else (w, h)
 
     def render(self, s, ident, seed):
         """Final PNG for one placed strip, honouring its ink and scale. Returns (rel_path, (w, h))."""
         if s.text in self.images:
             rel, size = self.images[s.text]
             return rel, size
-        h = int(H_STRIP * s.scale); cap = int(CAP * s.scale)
+        h = int(H_STRIP * self.mult * s.scale); cap = int(CAP * self.mult * s.scale)
         ink = {"teal": "teal", "black": "black", "blue": "blue", "green": "green", "red": "red"}.get(s.ink, "black")
         spr = sg.strip("" if s.kind == "arrow" else s.text, ink if s.kind != "arrow" else "blue", cap=cap,
                        seed=zlib.crc32(s.text.encode()) % 9973, height=h, arrow=(s.kind == "arrow"),
-                       max_w=160 if s.kind == "arrow" else None)
+                       max_w=int(160 * self.mult) if s.kind == "arrow" else None)
         fn = f"{ident}.png"
         spr.save(self.dir / fn)
         return f"assets/strips_auto/{fn}", spr.size
@@ -105,6 +111,66 @@ class Sprites:
 
 def slug(t):
     return re.sub(r"[^a-z0-9]+", "_", t.lower()).strip("_")[:18] or "x"
+
+
+def max_zoom(strips, ox, oy, base=1.015, margin=28, w=1080, h=1920):
+    """Largest punch-in scale that keeps every strip fully in frame (accounts for the 1.04 base push + drift)."""
+    smax = 9.0
+    for st in strips:
+        x0, y0, x1, y1 = st.bbox()
+        for px, py in ((x0, y0), (x1, y0), (x0, y1), (x1, y1)):
+            for p1, o, lim in ((w / 2 + (px - w / 2) * base, ox, w), (h / 2 + (py - h / 2) * base, oy, h)):
+                d = p1 - o
+                if d > 1e-6: smax = min(smax, (lim - margin - o) / d)
+                elif d < -1e-6: smax = min(smax, (o - margin) / -d)
+    return max(1.0, smax)
+
+
+def density_mult(n):
+    """Few items -> bigger strips so the mat is not mostly empty (reference reels fill the mat)."""
+    return 1.80 if n <= 2 else 1.50 if n == 3 else 1.25 if n <= 5 else 1.12 if n <= 7 else 1.0
+
+
+def free_spot(strips, w, h, area, margin=40, step=30):
+    """Best empty spot for a w x h picture: clear of every strip by `margin`, then closest to the middle."""
+    x0, y0, x1, y1 = area
+    boxes = [s.bbox() for s in strips]
+    cx, cy, best = (x0 + x1) / 2, (y0 + y1) / 2, None
+    y = y0 + h / 2 + 10
+    while y <= y1 - h / 2 - 10:
+        x = x0 + w / 2 + 10
+        while x <= x1 - w / 2 - 10:
+            box = (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
+            g = min([max(b[0] - box[2], box[0] - b[2], b[1] - box[3], box[1] - b[3]) for b in boxes] or [999])
+            if g >= margin:
+                score = (min(g, 160), -math.hypot(x - cx, y - cy))
+                if best is None or score > best[0]: best = (score, x, y)
+            x += step
+        y += step
+    return best
+
+
+def add_visual(b, bi, strips, rendered, sprites, area, seed, problems):
+    """b["visual"] = ["button"] -> a printed Lucide icon dropped into the largest free spot of the beat."""
+    kws = b.get("visual")
+    if not kws: return None
+    if vz is None:
+        problems.append(f"beat {bi + 1}: visual needs `pip install cairosvg scipy`"); return None
+    names = vz.find_icons(kws if isinstance(kws, list) else [kws], 1)
+    if not names:
+        problems.append(f"beat {bi + 1}: no icon found for {kws}"); return None
+    for size in (b.get("visual_size", 300), 250, 200, 160):
+        spr = vz.icon_cutout(names[0], b.get("visual_ink", "black"), size=size, margin=22, seed=seed + bi)
+        spot = free_spot(strips, spr.width, spr.height, area)
+        if spot:
+            fn = f"icon_b{bi + 1:02d}_{slug(names[0])}.png"; spr.save(sprites.dir / fn)
+            label = f"ICON:{bi + 1}"
+            sprites.register_image(label, f"assets/strips_auto/{fn}", spr.width)
+            st = E.Strip(label, spot[1], spot[2], random.Random(seed + bi).uniform(-6, 6), kind="image")
+            strips.append(st); rendered.append((f"assets/strips_auto/{fn}", spr.size))
+            return label
+    problems.append(f"beat {bi + 1}: no free room for the '{names[0]}' picture (use fewer/shorter items or visual_size)")
+    return None
 
 
 # ---------------------------------------------------------------- planning
@@ -143,7 +209,10 @@ def plan(script, whisper, seed, mode):
         by_text = {it["text"]: it for it in b["items"]}
         for attempt in range(24):                     # retry placement until the checker is happy (deterministic per seed)
             brng = random.Random(seed * 100003 + bi * 1009 + attempt)
-            name, strips = E.place_beat(role, texts, prev_arr, brng, force=b.get("arrange"))
+            n_words = len([t for t in texts if t not in sprites.images])
+            pick = b.get("arrange") if b.get("arrange") in E.ARR else E.pick_arrangement(role, prev_arr, brng, len(texts))
+            sprites.mult = b.get("size") or (1.0 if pick in ("big_claim", "spotlight") else density_mult(n_words))
+            name, strips = E.place_beat(role, texts, prev_arr, brng, force=pick)
             rendered = []
             for si, s in enumerate(strips):           # real PNGs -> real sizes -> resolve again -> slipgen.check_layout
                 if s.text in sprites.images:
@@ -157,7 +226,9 @@ def plan(script, whisper, seed, mode):
             if ok or name in E.OVERLAP_OK and not any(r.startswith("OUT") for r in rep):
                 break
         if not ok and not (name in E.OVERLAP_OK and not any(r.startswith("OUT") for r in rep)):
-            problems.append(f"beat {bi + 1} ({name}) after {attempt + 1} tries: " + "; ".join(r for r in rep if r.startswith(("OVERLAP", "OUT"))))
+            problems.append(f"beat {bi + 1} ({name}) after {attempt + 1} tries: " + "; ".join(r for r in rep if r.startswith(("OVERLAP", "OUT"))) + "  " + str([(q.text, round(q.x), round(q.y), round(q.w), round(q.rot)) for q in strips]))
+        vlabel = add_visual(b, bi, strips, rendered, sprites, area, seed, problems)
+        if vlabel: by_text[vlabel] = {"at": b.get("visual_at") or b.get("keyword") or texts[0]}
         # timing: each item lands on its own spoken word (looked up independently, so "kids ... adults" columns still sync)
         raw = []
         for s in strips:
@@ -193,6 +264,8 @@ def plan(script, whisper, seed, mode):
         first_land.append(min(lands) if lands else 0)
 
     # motion plan: entries via motion.pick_entry, clear_sweep between beats
+    sfx, camera = [], []
+    SFX_BY_STYLE = {"slide": "slide", "toss": "toss", "flick": "flick", "drag": "drag", "shuffle": "shuffle"}
     for bi, pb in enumerate(placed):
         nxt = first_land[bi + 1] if bi + 1 < len(placed) else None
         last = max(pb["lands"]) if pb["lands"] else 0
@@ -204,6 +277,14 @@ def plan(script, whisper, seed, mode):
             entry = mp.pick_entry(final_xy=(s.x, s.y), size=size, frame_wh=FRAME_WH, seed=seed * 1000 + bi * 50 + si,
                                   style=style, avoid_rects=[CAPTION_RECT], min_sep=45, recent=recent, final_rot=s.rot)
             recent.append(entry["angle"]); entries.append((s, rel, size, t, entry))
+            # sound: a whoosh when it starts moving, a paper slap (arrow: tick, "?": pop) when it settles
+            states = entry["states"]
+            settle = next((i for i, q in enumerate(states) if q["lift"] <= 0.02), len(states) - 1)
+            if s.kind == "word" or s.kind == "image":
+                sfx.append(dict(t=round(t, 3), file=SFX_BY_STYLE.get(entry["style"], "slide"), vol=0.30))
+                sfx.append(dict(t=round(t + settle / mp.FPS_OBJ, 3), file="slap", vol=0.50 if s.kind == "word" else 0.55))
+            else:
+                sfx.append(dict(t=round(t + settle / mp.FPS_OBJ, 3), file="tick" if s.kind == "arrow" else "pop", vol=0.40))
             sweep_in.append((s.x, s.y, s.rot, size))
         exits = (mp.clear_sweep(sweep_in, angle=(rng.uniform(0, 360)), stagger=1, frame_wh=FRAME_WH, seed=seed + bi)
                  if exit_sec is not None else [None] * len(entries))
@@ -215,6 +296,17 @@ def plan(script, whisper, seed, mode):
                            states=[dict(x=r1(q["x"]), y=r1(q["y"]), rot=r1(q["rot"]), scale=r1(q["scale"], 4), lift=r1(q["lift"], 4)) for q in entry["states"]]),
                 exit=None if ex is None else dict(angle=r1(ex["angle"]), states=[dict(x=r1(q["x"]), y=r1(q["y"]), rot=r1(q["rot"]),
                                                   scale=r1(q["scale"], 4), lift=r1(q["lift"], 4), hidden=bool(q.get("hidden", False))) for q in ex["states"]])))
+        if exit_sec is not None:
+            sfx.append(dict(t=round(exit_sec, 3), file="sweep", vol=0.35))
+        # camera: every beat pushes in slowly; claim/twist/resolution (and big_claim) punch in hard on the strips
+        key_beat = pb["role"] in ("claim", "twist", "resolution") or pb["arr"] == "big_claim"
+        bbs = [q.bbox() for q in pb["strips"]]
+        cx = (min(b[0] for b in bbs) + max(b[2] for b in bbs)) / 2; cy = (min(b[1] for b in bbs) + max(b[3] for b in bbs)) / 2
+        want = 1.075 if key_beat else 1.03
+        peak = round(min(want, max_zoom(pb["strips"], cx, cy)), 4)         # never crop a strip out of frame
+        camera.append(dict(t0=round(min(pb["lands"]), 3), t1=round(exit_sec if exit_sec else max(pb["lands"]) + 2.5, 3),
+                           peak=peak, ease_in=0.35 if key_beat else 1.4, ease_out=0.45,
+                           ox=round(cx), oy=round(cy)))
         end = exit_sec if exit_sec is not None else 1e9
         caption_spans.append((first_land[bi], end if exit_sec else 1e9, "high" if pb["arr"] == "big_claim" else "low"))
 
@@ -226,7 +318,8 @@ def plan(script, whisper, seed, mode):
         t0 = words[hw or 0]["start"] if words else 0.0
         t1 = round(exit_secs[0], 3) if exit_secs and exit_secs[0] else round(t0 + 3.0, 3)
         hook = dict(hook_fit, t0=round(t0, 3), t1=t1)
-    return dict(items=out_items, captions=cap_words, hook=hook, placed=placed, problems=problems, contrast=ratio)
+    sfx.sort(key=lambda e: e["t"])
+    return dict(items=out_items, captions=cap_words, hook=hook, placed=placed, problems=problems, contrast=ratio, sfx=sfx, camera=camera)
 
 
 # ---------------------------------------------------------------- preview (look at this before rendering)
@@ -270,6 +363,8 @@ def main():
               open(assets / "motion_plan.json", "w", encoding="utf-8"), indent=2)
     json.dump(res["captions"], open(assets / "captions.json", "w", encoding="utf-8"), indent=1)
     json.dump(res["hook"], open(assets / "hook.json", "w", encoding="utf-8"), indent=1)
+    json.dump(dict(segments=res["camera"]), open(assets / "camera.json", "w", encoding="utf-8"), indent=1)
+    json.dump(res["sfx"], open(assets / "sfx.json", "w", encoding="utf-8"), indent=1)
     preview(res, assets / "desk.png", Path(a.preview), script)
     probs = res["problems"] + E.check_harmony(dict(problems=[], beats=[dict(strips=[dict(land=i["startSec"])]) for i in res["items"]], captions=res["captions"]))
     print(f"seed {seed} mode {mode}: {len(res['items'])} objects, {len(res['captions'])} caption words, contrast {res['contrast']:.1f}:1")

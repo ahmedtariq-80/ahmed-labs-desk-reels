@@ -84,7 +84,8 @@ export const Captions: React.FC<{ tSec: number }> = ({ tSec }) => {
           lineHeight: 1,
           whiteSpace: "nowrap",
           color: rgb(active.color),
-          background: active.pill && active.pill_bg ? rgb(active.pill_bg) : "none",
+          background:
+            active.pill && active.pill_bg ? rgb(active.pill_bg) : "none",
           padding: active.pill ? "0.18em 0.45em" : 0,
           borderRadius: "0.4em",
           transform: `scale(${scale})`,
@@ -104,30 +105,49 @@ export const HookTitle: React.FC<{ tSec: number }> = ({ tSec }) => {
   const hook = useJson<HookSpec | null>("assets/hook.json");
   if (!hook || tSec < hook.t0 || tSec >= hook.t1) return null;
 
-  const line = (text: string, px: number, y: number) => (
-    <div
-      className="absolute inset-x-0 text-center"
-      style={{
-        top: y,
-        transform: "translateY(-50%)",
-        fontFamily: FONT,
-        fontSize: px,
-        lineHeight: 1,
-        whiteSpace: "nowrap",
-        color: "rgb(245,245,239)",
-        textShadow: "0 4px 14px rgba(0,0,0,0.6)",
-      }}
-    >
-      {text}
-    </div>
-  );
+  // Entrance: the small line fades in, then the big lines slam in from 1.25x (2-3 frames at 24 fps).
+  const age = tSec - hook.t0;
+  const line = (
+    text: string,
+    px: number,
+    y: number,
+    delay: number,
+    slam: boolean,
+  ) => {
+    const k = Math.max(0, Math.min(1, (age - delay) / 0.14));
+    const scale = slam ? 1 + 0.25 * Math.pow(1 - k, 2) : 1;
+    return (
+      <div
+        className="absolute inset-x-0 text-center"
+        style={{
+          top: y,
+          opacity: k,
+          transform: `translateY(-50%) scale(${scale})`,
+          fontFamily: FONT,
+          fontSize: px,
+          lineHeight: 1,
+          whiteSpace: "nowrap",
+          color: "rgb(245,245,239)",
+          textShadow: "0 4px 14px rgba(0,0,0,0.6)",
+        }}
+      >
+        {text}
+      </div>
+    );
+  };
 
   return (
     <div className="pointer-events-none absolute inset-0">
-      {line(hook.small, hook.small_px, hook.y_small)}
+      {line(hook.small, hook.small_px, hook.y_small, 0, false)}
       {(hook.big_lines ?? [hook.big]).map((text, i) => (
         <React.Fragment key={i}>
-          {line(text, hook.big_px, hook.y_big + i * (hook.line_gap ?? 0))}
+          {line(
+            text,
+            hook.big_px,
+            hook.y_big + i * (hook.line_gap ?? 0),
+            0.12 + i * 0.1,
+            true,
+          )}
         </React.Fragment>
       ))}
     </div>

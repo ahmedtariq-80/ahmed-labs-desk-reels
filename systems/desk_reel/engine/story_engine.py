@@ -307,8 +307,11 @@ def ladder(items, rng):             # rungs: alternate left/right, rising
 
 def spotlight(items, rng):          # one big in centre, others pushed to the edges (focus by exclusion)
     out = [Strip(items[0], CX, CY - 60, 0, scale=1.7, ink="teal")]
-    corners = [(250, 420), (830, 420), (250, 1130), (830, 1130)]
-    out += [Strip(t, *corners[i], rng.uniform(-6, 6), scale=0.8) for i, t in enumerate(items[1:5])]
+    ys = [430, 570, 1080, 1170]                     # staggered rows so wide strips never need to share a row
+    for i, t in enumerate(items[1:5]):
+        st = Strip(t, 0, ys[i], rng.uniform(-6, 6))
+        st.x = DESIGN_BOX[0] + st.w / 2 + 14 if i % 2 == 0 else DESIGN_BOX[2] - st.w / 2 - 14   # hug the side, whatever the width
+        out.append(st)
     return out
 
 
@@ -374,7 +377,7 @@ def pick_arrangement(role, prev, rng, n_items, max_items=None):
     return rng.choice(pool)
 
 
-_ANCHORS = (-110, 0, 90)                # content centre relative to the middle of AREA
+_ANCHORS = (-50, 50, 130)                # content centre relative to the middle of AREA
 _prev_anchor = [None]
 
 

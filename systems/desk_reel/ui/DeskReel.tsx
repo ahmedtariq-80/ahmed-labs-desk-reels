@@ -4,7 +4,6 @@ import {
   Audio,
   Img,
   getStaticFiles,
-  interpolate,
   staticFile,
   useCurrentFrame,
   useDelayRender,
@@ -12,6 +11,15 @@ import {
 } from "remotion";
 import { Badges } from "../../../src/components/Badges";
 import { Captions, HookTitle } from "../../../src/components/Captions";
+import {
+  CameraSegment,
+  Grain,
+  Vignette,
+  driftAt,
+  punchAt,
+} from "../../../src/components/CameraFx";
+import { Sfx } from "../../../src/components/Sfx";
+import { useJson } from "../../../src/utils/useJson";
 
 interface MotionState {
   x: number;
@@ -186,7 +194,7 @@ export const DeskReel: React.FC<DeskReelProps> = ({
   audioPath = "assets/narration.mp3",
 }) => {
   const frame = useCurrentFrame();
-  const { durationInFrames, fps } = useVideoConfig();
+  const { fps } = useVideoConfig();
   const [deskImgFailed, setDeskImgFailed] = useState(false);
 
   const motionPlan = useMotionPlan(motionPlanPath);
@@ -194,53 +202,66 @@ export const DeskReel: React.FC<DeskReelProps> = ({
 
   const tSec = frame / fps;
 
-  // Subtle 2.5D overhead camera zoom (1.00 -> 1.03)
-  const cameraScale = interpolate(
-    frame,
-    [0, Math.max(1, durationInFrames - 1)],
-    [1.0, 1.03],
-    {
-      extrapolateLeft: "clamp",
-      extrapolateRight: "clamp",
-    },
+  // Camera: a constant 1.015 floor keeps handheld drift from exposing the desk edge; the real movement
+  // is the per-beat push/punch-in from public/assets/camera.json (capped so no strip leaves the frame).
+  const baseScale = 1.015;
+  const cameraPlan = useJson<{ segments: CameraSegment[] }>(
+    "assets/camera.json",
   );
+  const punch = punchAt(cameraPlan?.segments ?? [], tSec);
+  const drift = driftAt(tSec);
 
   return (
     <AbsoluteFill className="bg-inkBlack font-display text-inkBlack">
       {/* Voiceover */}
       <Audio src={staticFile(audioPath)} />
 
-      {/* 2.5D Overhead Camera Layer */}
+      {/* Paper sounds: arrivals, landings, desk clears (public/assets/sfx.json) */}
+      <Sfx />
+
+      {/* 2.5D Overhead Camera Layer: punch-in (outer) + handheld drift and exposure wobble (inner) */}
       <AbsoluteFill
         style={{
-          transform: `scale(${cameraScale})`,
-          transformOrigin: "center center",
+          transform: `scale(${punch.scale})`,
+          transformOrigin: `${punch.ox}px ${punch.oy}px`,
         }}
       >
-        {/* Base Layer: Top-down desk photo */}
-        <CssDeskFallback />
-        {deskAsset && !deskImgFailed && (
-          <Img
-            src={staticFile(deskAsset)}
-            alt="Overhead studio desk"
-            onError={() => setDeskImgFailed(true)}
-            className="absolute inset-0 h-full w-full object-cover"
-          />
-        )}
+        <AbsoluteFill
+          style={{
+            transform: `translate(${drift.dx}px, ${drift.dy}px) rotate(${drift.rot}deg) scale(${baseScale})`,
+            transformOrigin: "center center",
+            filter: `brightness(${drift.expo})`,
+          }}
+        >
+          {/* Base Layer: Top-down desk photo */}
+          <CssDeskFallback />
+          {deskAsset && !deskImgFailed && (
+            <Img
+              src={staticFile(deskAsset)}
+              alt="Overhead studio desk"
+              onError={() => setDeskImgFailed(true)}
+              className="absolute inset-0 h-full w-full object-cover"
+            />
+          )}
 
-        {/* Two-line hook, driven by public/assets/hook.json */}
-        <HookTitle tSec={tSec} />
+          {/* Two-line hook, driven by public/assets/hook.json */}
+          <HookTitle tSec={tSec} />
 
-        {/* 360-degree Stop-Motion Objects (no hands, on twos = 12 FPS) */}
-        {motionPlan?.items.map((item) => (
-          <MotionObject
-            key={item.id}
-            item={item}
-            tSec={tSec}
-            fpsObj={motionPlan.fpsObj}
-          />
-        ))}
+          {/* 360-degree Stop-Motion Objects (no hands, on twos = 12 FPS) */}
+          {motionPlan?.items.map((item) => (
+            <MotionObject
+              key={item.id}
+              item={item}
+              tSec={tSec}
+              fpsObj={motionPlan.fpsObj}
+            />
+          ))}
+        </AbsoluteFill>
       </AbsoluteFill>
+
+      {/* Depth + film grain over the desk (captions and badges stay clean on top) */}
+      <Vignette />
+      <Grain frame={frame} />
 
       {/* Story-driven single-word captions, driven by public/assets/captions.json */}
       <Captions tSec={tSec} />
