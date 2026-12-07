@@ -1,0 +1,16 @@
+{
+ "small": "LOOKS PREMIUM.",
+ "big": "STILL WON'T SELL?",
+ "big_lines": [
+  "STILL WON'T",
+  "SELL?"
+ ],
+ "big_px": 112,
+ "small_px": 58,
+ "y_small": 400,
+ "y_big": 520,
+ "line_gap": 120,
+ "floor": 744,
+ "t0": 0.0,
+ "t1": 6.03
+}

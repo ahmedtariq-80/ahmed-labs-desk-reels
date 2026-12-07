@@ -1,0 +1,140 @@
+{
+  "title": "Fix It Friday - vague CTA",
+  "seed": 7,
+  "mode": "calm",
+  "hook": {
+    "small": "LOOKS PREMIUM.",
+    "big": "STILL WON'T SELL?",
+    "at": "looks"
+  },
+  "beats": [
+    {
+      "role": "question",
+      "keyword": "why",
+      "items": [
+        {
+          "image": "assets/cutouts_graded/phone_cutout_cut.png",
+          "width": 240
+        },
+        {
+          "text": "WHY?",
+          "at": "why"
+        }
+      ],
+      "arrange": "scatter"
+    },
+    {
+      "role": "list",
+      "keyword": "promise",
+      "items": [
+        {
+          "text": "ONE PROMISE",
+          "at": "promise"
+        },
+        {
+          "text": "YOUR NUMBERS",
+          "at": "numbers"
+        }
+      ],
+      "visual": [
+        "promise"
+      ]
+    },
+    {
+      "role": "list",
+      "keyword": "calm",
+      "items": [
+        {
+          "text": "CLEAR",
+          "at": "clear"
+        },
+        {
+          "text": "CALM",
+          "at": "calm"
+        },
+        {
+          "text": "NICE",
+          "at": "nice"
+        }
+      ],
+      "visual": [
+        "quality"
+      ]
+    },
+    {
+      "role": "contrast",
+      "keyword": "button",
+      "items": [
+        {
+          "text": "BUTTON",
+          "at": "button"
+        },
+        {
+          "text": "LEARN MORE",
+          "at": "learn"
+        },
+        {
+          "text": "ZERO DIRECTION",
+          "at": "zero"
+        },
+        {
+          "text": "SWAP TO",
+          "at": "swap"
+        },
+        {
+          "text": "SEE WHAT TO ASK",
+          "at": "see"
+        },
+        {
+          "text": "READER KNOWS",
+          "at": "knows"
+        }
+      ],
+      "visual": [
+        "button"
+      ]
+    },
+    {
+      "role": "hierarchy",
+      "keyword": "audience",
+      "items": [
+        {
+          "text": "ONE PROMISE",
+          "at": "promise#2"
+        },
+        {
+          "text": "ONE AUDIENCE",
+          "at": "audience"
+        },
+        {
+          "text": "ONE CLEAR NEXT STEP",
+          "at": "clear#2"
+        }
+      ],
+      "visual": [
+        "target"
+      ]
+    },
+    {
+      "role": "resolution",
+      "keyword": "save",
+      "items": [
+        {
+          "text": "SAVE THAT",
+          "at": "save"
+        },
+        {
+          "text": "TRY IT ON YOUR NEXT AD",
+          "at": "try"
+        },
+        {
+          "text": "SEND IT TO ME",
+          "at": "send"
+        }
+      ],
+      "visual": [
+        "send"
+      ]
+    }
+  ]
+}
