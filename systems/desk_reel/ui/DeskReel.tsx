@@ -199,6 +199,7 @@ export const DeskReel: React.FC<DeskReelProps> = ({
 
   const motionPlan = useMotionPlan(motionPlanPath);
   const deskAsset = resolveDeskAssetPath();
+  const basePath = motionPlanPath.startsWith("active/") ? "active" : "assets";
 
   const tSec = frame / fps;
 
@@ -206,7 +207,7 @@ export const DeskReel: React.FC<DeskReelProps> = ({
   // is the per-beat push/punch-in from public/assets/camera.json (capped so no strip leaves the frame).
   const baseScale = 1.015;
   const cameraPlan = useJson<{ segments: CameraSegment[] }>(
-    "assets/camera.json",
+    `${basePath}/camera.json`,
   );
   const punch = punchAt(cameraPlan?.segments ?? [], tSec);
   const drift = driftAt(tSec);
@@ -216,8 +217,8 @@ export const DeskReel: React.FC<DeskReelProps> = ({
       {/* Voiceover */}
       <Audio src={staticFile(audioPath)} />
 
-      {/* Paper sounds: arrivals, landings, desk clears (public/assets/sfx.json) */}
-      <Sfx />
+      {/* Paper sounds: arrivals, landings, desk clears (sfx.json) */}
+      <Sfx basePath={basePath} />
 
       {/* 2.5D Overhead Camera Layer: punch-in (outer) + handheld drift and exposure wobble (inner) */}
       <AbsoluteFill
@@ -244,8 +245,8 @@ export const DeskReel: React.FC<DeskReelProps> = ({
             />
           )}
 
-          {/* Two-line hook, driven by public/assets/hook.json */}
-          <HookTitle tSec={tSec} />
+          {/* Two-line hook, driven by hook.json */}
+          <HookTitle tSec={tSec} basePath={basePath} />
 
           {/* 360-degree Stop-Motion Objects (no hands, on twos = 12 FPS) */}
           {motionPlan?.items.map((item) => (
@@ -263,8 +264,8 @@ export const DeskReel: React.FC<DeskReelProps> = ({
       <Vignette />
       <Grain frame={frame} />
 
-      {/* Story-driven single-word captions, driven by public/assets/captions.json */}
-      <Captions tSec={tSec} />
+      {/* Story-driven single-word captions, driven by captions.json */}
+      <Captions tSec={tSec} basePath={basePath} />
 
       {/* Persistent Brand & Compliance Badges */}
       <Badges />

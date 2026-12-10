@@ -19,6 +19,7 @@ Make 30-45 second vertical reels that explain one ad-strategy idea by placing pa
    - fonts, the strip alphabet, ink colours -> `references/FONTS_AND_ALPHABET.md` (and look at `assets/alphabet_specimen.png`)
    - voice, captions, timing -> `references/VOICE_AND_CAPTIONS.md`
    - what is proven and what is not -> `references/STATUS_AND_LESSONS.md`
+   - the mascot as a paper cut-out (poses, beat types, motion, checks) -> `references/MASCOT_ON_DESK.md`
 
 ## Workflow
 1. **Brief**: topic, series (Ad Autopsy / Fix It Friday / Brief to Campaign), one idea, one savable takeaway. Write 5 hook options, pick one.
@@ -37,7 +38,7 @@ Make 30-45 second vertical reels that explain one ad-strategy idea by placing pa
 
 ## Hard rules (short version)
 - Palette: black #0F0F0F, charcoal #2E2E2E, grey #A7A7A7, paper #F5F5EF, deep teal #1F4E4A. Fonts: Short Stack, Patrick Hand, Inter.
-- The mascot is never redrawn in code and never goes through printcut or slipgen (no white paper margin or sticker outline). He appears only as a flat corner reaction with his bubble.
+- The mascot is never redrawn in code. On the desk he is a printed, scissor-cut paper cut-out made ONLY by `scripts/mascot.py` from the approved cleaned poses in `assets/mascot/`; the paper edge is part of the look here (the no-border rule is for flat carousels only). Max 4 appearances per reel, never over strips, hook text or captions, never in the bottom 25 percent, held at least 0.5 s per pose. See `references/MASCOT_ON_DESK.md`.
 - One idea per strip, 1-3 words, capitals. One highlighted word per caption sentence.
 - No health claims, no promised results. Concept ads say: "Concept example. Not a real client."
 - Original work only: never copy other creators' drawings, characters, scripts or captions. The reference reels in the research were studied for structure only.
@@ -47,6 +48,7 @@ Make 30-45 second vertical reels that explain one ad-strategy idea by placing pa
 - `scripts/storyboard.py` - beat plan -> desk scenes + storyboard sheet; `--auto` is a rough starter only.
 - `scripts/visuals.py` - finds an open-licence icon for any concept (Lucide) and prints+cuts it: `find_icons`, `icon_cutout`.
 - `scripts/motion.py` - 360 degree stop-motion entry/exit: `make_entry`, `pick_entry`, `pick_angles`, `entry_state`, `make_exit`, `clear_sweep`; `--demo plate.jpg` renders a test.
+- `scripts/mascot.py` - the mascot cut-out: `cutout`, `find_slot` (free-space cameo placement), `--demo plate.png` pose-swap test. `storyboard.py` accepts a `mascot` beat and a `cameo` on any beat.
 - `scripts/printcut.py` - turns any picture or a video frame into a printed, scissor-cut paper cut-out; `--grade cold`, `--bg`, `--paper-ref` blend it into the background; `--subject` cuts out the subject.
 - Setup: `python -m pip install pillow numpy scipy cairosvg` (optional: `opencv-python-headless` for straight-cut scissor edges and `--subject`; ffmpeg for `--video`).
 - Fonts live in `scripts/fonts` (licences in `scripts/fonts/licenses`). Check `assets/alphabet_specimen.png` for the target look. Run scripts from any folder; they find the fonts next to themselves.

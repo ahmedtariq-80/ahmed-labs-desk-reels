@@ -57,9 +57,12 @@ const useShortStack = () => {
 };
 
 /** One word at a time. Tier decides size, the pill marks the keyword, the first frames pop. */
-export const Captions: React.FC<{ tSec: number }> = ({ tSec }) => {
+export const Captions: React.FC<{ tSec: number; basePath?: string }> = ({
+  tSec,
+  basePath = "assets",
+}) => {
   useShortStack();
-  const words = useJson<CaptionWord[]>("assets/captions.json");
+  const words = useJson<CaptionWord[]>(`${basePath}/captions.json`);
   if (!words) return null;
 
   let active: CaptionWord | null = null;
@@ -100,9 +103,12 @@ export const Captions: React.FC<{ tSec: number }> = ({ tSec }) => {
 };
 
 /** Two-line hook: small line over big line (size contrast is the style). */
-export const HookTitle: React.FC<{ tSec: number }> = ({ tSec }) => {
+export const HookTitle: React.FC<{ tSec: number; basePath?: string }> = ({
+  tSec,
+  basePath = "assets",
+}) => {
   useShortStack();
-  const hook = useJson<HookSpec | null>("assets/hook.json");
+  const hook = useJson<HookSpec | null>(`${basePath}/hook.json`);
   if (!hook || tSec < hook.t0 || tSec >= hook.t1) return null;
 
   // Entrance: the small line fades in, then the big lines slam in from 1.25x (2-3 frames at 24 fps).

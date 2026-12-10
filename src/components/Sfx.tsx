@@ -9,9 +9,11 @@ interface SfxEvent {
 }
 
 /** Paper sounds for every strip arrival, landing and desk clear (public/assets/sfx.json, made by story_plan.py). */
-export const Sfx: React.FC = () => {
+export const Sfx: React.FC<{ basePath?: string }> = ({
+  basePath = "assets",
+}) => {
   const { fps } = useVideoConfig();
-  const events = useJson<SfxEvent[]>("assets/sfx.json");
+  const events = useJson<SfxEvent[]>(`${basePath}/sfx.json`);
   if (!events) return null;
   return (
     <>

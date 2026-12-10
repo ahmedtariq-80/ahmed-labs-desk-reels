@@ -28,3 +28,9 @@
 4. Optional: build a glyph library from the user's real handwriting (A-Z, 0-9 written three times, photographed).
 5. Optional: new plate with a larger empty desk area for the dark-desk look.
 6. Experiment 1: carousel vs reel for the same story; reel wins if reach >= 2x and saves+shares per 1,000 reached are not lower.
+
+## Mascot on the desk (tested as stills only)
+- Verified by looking at frames: the mascot as a printed cut-out with a paper edge reads clearly on the dark teal mat; without the edge his black shirt and hair disappear. Cold colour grade turned his skin brown, so mascot cut-outs use `grade none`.
+- Spark lines and the lightbulb were removed from the poses (they became bumps in the paper edge); use printed icon props instead.
+- `storyboard.py` mascot beat + cameo placement ran on the real desk plate; layout ok.
+- NOT verified: motion (flick swap, wobble), sound, a full render, the Remotion wiring.

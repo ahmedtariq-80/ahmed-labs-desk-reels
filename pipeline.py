@@ -147,6 +147,7 @@ def main() -> int:
     mp3_path = topic_dir / "narration.mp3"
     script_path = topic_dir / "script.txt"
     words_path = gen_dir / "narration.words.json"
+    script_beats_path = topic_dir / "script_beats.json"
     beats_path = topic_dir / "beats.json"
 
     # 1. Shared Audio & Word Timestamps
@@ -173,33 +174,58 @@ def main() -> int:
             for img in imgs:
                 run([PY, cutout_script, img, "--mode", "auto", "--grade", "none", "--no-preview", "-o", cutouts_dir])
 
-    # 3. Require creative beats.json
-    if not beats_path.exists():
+    # 3. Require creative script_beats.json or beats.json
+    active_beats = script_beats_path if script_beats_path.is_file() else beats_path
+    if not active_beats.is_file():
         print(
             f"Ready for creative beats: {beats_path} does not exist yet.\n"
-            "Craft beats.json from script.txt (or ask your assistant to generate it) and re-run pipeline.py.",
+            "Craft script_beats.json or beats.json from script.txt and re-run pipeline.py.",
             file=sys.stderr,
         )
         return 1
 
-    # 4. System Builder (e.g., story_engine + slipgen + motion.py -> motion_plan.json)
-    run([
-        PY,
-        builder_script,
-        "--beats",
-        beats_path,
-        "--words",
-        words_path,
-        "--out-dir",
-        gen_dir,
-        "--rel-prefix",
-        "active",
-        "--mode",
-        args.mode,
-        "--seed",
-        str(args.seed),
-        *(["--shape", args.shape] if args.shape else []),
-    ])
+    # 4. System Builder (story_plan.py for script_beats/dict with mascot/visuals; build_reel.py for legacy list)
+    beats_data = json.loads(active_beats.read_text(encoding="utf-8"))
+    story_planner = sys_dir / "engine" / "story_plan.py"
+    if isinstance(beats_data, dict) and story_planner.is_file():
+        desk_override = topic_dir / "desk.png"
+        run([
+            PY,
+            story_planner,
+            "--script",
+            active_beats,
+            "--words",
+            words_path,
+            "--out-dir",
+            gen_dir,
+            "--rel-prefix",
+            "active",
+            "--preview",
+            gen_dir / "preview",
+            "--mode",
+            args.mode,
+            "--seed",
+            str(args.seed),
+            *(["--desk", desk_override] if desk_override.is_file() else []),
+        ])
+    else:
+        run([
+            PY,
+            builder_script,
+            "--beats",
+            active_beats,
+            "--words",
+            words_path,
+            "--out-dir",
+            gen_dir,
+            "--rel-prefix",
+            "active",
+            "--mode",
+            args.mode,
+            "--seed",
+            str(args.seed),
+            *(["--shape", args.shape] if args.shape else []),
+        ])
 
     # 5. Stage ONLY this topic into public/active/
     if ACTIVE_DIR.exists():
@@ -207,10 +233,12 @@ def main() -> int:
     ACTIVE_DIR.mkdir(parents=True, exist_ok=True)
     shutil.copy2(mp3_path, ACTIVE_DIR / "narration.mp3")
     shutil.copy2(words_path, ACTIVE_DIR / "narration.words.json")
-    if (gen_dir / "motion_plan.json").is_file():
-        shutil.copy2(gen_dir / "motion_plan.json", ACTIVE_DIR / "motion_plan.json")
-    if (gen_dir / "strips").is_dir():
-        shutil.copytree(gen_dir / "strips", ACTIVE_DIR / "strips")
+    for jf in ("motion_plan.json", "captions.json", "hook.json", "camera.json", "sfx.json"):
+        if (gen_dir / jf).is_file():
+            shutil.copy2(gen_dir / jf, ACTIVE_DIR / jf)
+    for sd in ("strips", "strips_auto"):
+        if (gen_dir / sd).is_dir():
+            shutil.copytree(gen_dir / sd, ACTIVE_DIR / sd)
     if cutouts_dir.is_dir():
         shutil.copytree(cutouts_dir, ACTIVE_DIR / "cutouts")
 

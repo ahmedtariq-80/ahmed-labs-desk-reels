@@ -17,6 +17,9 @@ Beat types and their fields:
   stat     {"say", "number": "3", "label": "REASONS", "icon": [...]}                                  (never invent statistics)
   example  {"say", "label": "THE ROOF", "sub": "NOT THE LADDER", "icon": ["roof"], "concept": true}
   cta      {"say", "texts": ["DM 'AUDIT'", "AHMED LABS"], "icon": ["send"]}
+  mascot   {"say", "pose": "thinking", "text": "WHAT IF ?", "rot": -3}   a reaction beat: the desk is clear, the mascot cut-out is the picture
+Any beat may add a small cameo: "cameo": {"pose": "thumbsup", "height": 300, "prefer": ["BR", "BL"]}. It is placed only in free space
+(never over strips, hook text or the caption band) and is skipped with a note if nothing fits.
 Picture choice: "icon" keywords -> visuals.find_icons -> printed cut-out. Or give "picture": "path.png" to use your own image via printcut.
 """
 import argparse, json, math, os, random, re, sys
@@ -24,7 +27,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-import slipgen as sg, visuals as vz, printcut as pc
+import slipgen as sg, visuals as vz, printcut as pc, mascot as mc
 
 PAPER, TEAL = (245, 245, 239), (31, 78, 74)
 def _font(name, size):
@@ -148,13 +151,28 @@ def lay_cta(b, W, H, seed):
     return out, notes, []
 
 
-LAYOUTS = dict(hook=lay_hook, list=lay_list, columns=lay_columns, flow=lay_flow, stat=lay_stat, example=lay_example, cta=lay_cta)
+def lay_mascot(b, W, H, seed):
+    """Reaction beat: the mascot cut-out alone (plus an optional one-line strip below). Poses: see mascot.POSES."""
+    txt = b.get("text"); hgt = 440 if txt else 520
+    spr = mc.cutout(b.get("pose", "thinking"), hgt, 26, seed, b.get("rot", -3))
+    out = [[spr, W / 2, 740 if txt else 770, "MASCOT"]]
+    if txt: out.append([S(txt, "teal", seed + 1), W / 2, 1020, "LABEL"])
+    return out, [b.get("pose", "thinking")], []
+
+
+LAYOUTS = dict(mascot=lay_mascot, hook=lay_hook, list=lay_list, columns=lay_columns, flow=lay_flow, stat=lay_stat, example=lay_example, cta=lay_cta)
 
 
 # ------------------------------------------------------------------ render
 def render_beat(b, plate, seed=0):
     bg = plate.convert("RGBA"); W, H = bg.size
     out, notes, lines = LAYOUTS[b["type"]](b, W, H, seed)
+    cam = b.get("cameo")
+    if cam:                                                      # small mascot reaction in free space only
+        spr = mc.cutout(cam.get("pose", "thinking"), cam.get("height", 300), 22, seed + 7, cam.get("rot", 3))
+        slot = mc.find_slot(out, spr.size, W, H, bool(lines), tuple(cam.get("prefer", ("BR", "BL", "TR", "TL"))))
+        if slot: out.append([spr, slot[0], slot[1], "MASCOT"]); notes.append("cameo " + cam.get("pose", "thinking"))
+        else: notes.append("cameo skipped: no free space")
     ok, rep = sg.check_layout([(s, x, y, n) for s, x, y, n in out], bounds=(0, 0, W, H))
     for spr, cx, cy, name in out:
         sg.paste_with_shadow(bg, spr, cx, cy)

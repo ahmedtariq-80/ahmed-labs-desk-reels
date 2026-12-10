@@ -57,3 +57,8 @@ with a tiny pick-up first and accelerating steps (10, 26, 52, 84, 100 percent). 
 ## Verified
 Demo rendered and checked by frames on the teal mat plate: seven objects arrived from different angles with different styles, the layout check passed,
 and a sweep cleared the desk. Not verified: in a real engine, or with a real voice.
+
+## Mascot motion
+- Enter like any cut-out (`motion.pick_entry`), then hold the pose at least 0.5 s. Swap to another pose on twos (12 fps) with a short paper flick sound; between swaps a tiny shift (1-3 px) and rotation (+-1 degree) so it feels hand-moved.
+- Appear on key beats only (hook doubt, the fix, the takeaway, the call to action); at most 4 appearances. Exit with `clear_sweep` or slide off the nearest edge.
+- Never let him cross a strip or caption while moving: compute the swept path against the layout.

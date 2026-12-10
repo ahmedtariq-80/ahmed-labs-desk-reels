@@ -1,0 +1,52 @@
+{
+  "title": "Mascot Pipeline Test",
+  "seed": 7,
+  "mode": "calm",
+  "hook": {
+    "small": "LOOKS PREMIUM.",
+    "big": "STILL WON'T SELL?",
+    "at": "looks"
+  },
+  "beats": [
+    {
+      "role": "question",
+      "keyword": "why",
+      "arrange": "scatter",
+      "items": [
+        { "image": "assets/cutouts_graded/phone_cutout_cut.png", "width": 230 },
+        { "text": "WHY?", "at": "why" }
+      ],
+      "cameo": {
+        "pose": "analyzing",
+        "height": 250,
+        "prefer": ["BL", "BR"],
+        "at": "looks"
+      }
+    },
+    {
+      "role": "mascot",
+      "keyword": "promise",
+      "poses": [
+        { "pose": "thinking", "at": "here's" },
+        { "pose": "idea", "at": "one" }
+      ],
+      "text": "WHAT IF ?",
+      "text_at": "promise"
+    },
+    {
+      "role": "list",
+      "keyword": "calm",
+      "items": [
+        { "text": "CLEAR", "at": "clear" },
+        { "text": "CALM", "at": "calm" },
+        { "text": "NICE", "at": "nice" }
+      ],
+      "cameo": {
+        "pose": "thumbsup",
+        "height": 260,
+        "prefer": ["BR", "BL", "TR"],
+        "at": "calm"
+      }
+    }
+  ]
+}

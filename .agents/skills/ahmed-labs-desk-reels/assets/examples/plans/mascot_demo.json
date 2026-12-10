@@ -1,0 +1,10 @@
+{
+  "title": "Mascot demo - Fix It Friday (concept)",
+  "beats": [
+    {"type": "hook", "say": "Looks premium. Still won't sell.", "lines": ["LOOKS PREMIUM.", "STILL WON'T SELL?"], "icon": ["gem"]},
+    {"type": "mascot", "say": "So what's missing? Think about it.", "pose": "thinking", "text": "WHAT IF ?"},
+    {"type": "list", "say": "No promise. No first step. No reason to start.", "items": [{"text": "NO PROMISE", "icon": ["target"]}, {"text": "NO FIRST STEP", "icon": ["footsteps"]}, {"text": "NO REASON", "icon": ["clock"]}]},
+    {"type": "stat", "say": "Three fixes.", "number": "3", "label": "FIXES", "icon": ["wrench"], "cameo": {"pose": "idea", "height": 300, "prefer": ["BL", "BR"]}},
+    {"type": "cta", "say": "Send me your ad.", "texts": ["DM 'AUDIT'", "AHMED LABS"], "icon": ["send"], "cameo": {"pose": "thumbsup", "height": 280}}
+  ]
+}

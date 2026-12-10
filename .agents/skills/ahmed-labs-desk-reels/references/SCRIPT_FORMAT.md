@@ -29,3 +29,8 @@ Spoken text -> word timestamps -> beats. Each beat fires when a named word start
 - Storyboard card per ~5 s: [time] [spoken line] [what appears] [slot]. Get approval before rendering.
 - Estimated timing fallback (no voice yet): word duration = 0.12 + 0.05 * letters; pause after . ? = 0.45 s, : = 0.30, , = 0.20, else 0.03; start at 0.4 s.
   Replace with real Whisper timestamps as soon as the voice exists.
+
+## Mascot beats
+- `{"at": "word:what", "do": "mascot", "pose": "thinking", "text": "WHAT IF ?"}` = reaction beat: the desk is cleared (or nearly), the cut-out lands with a flick, and swaps pose on the next mascot beat.
+- `{"cameo": {"pose": "thumbsup", "height": 300}}` on any `place`/storyboard beat = a small mascot in free space only. If nothing is free it is skipped, never forced.
+- Poses: thinking, analyzing, pointing, idea, writing, thumbsup, happy. Suggested use: hook/doubt -> thinking, diagnosis -> analyzing, explain -> pointing, fix -> idea, takeaway -> thumbsup, CTA -> happy.
